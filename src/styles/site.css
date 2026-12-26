@@ -349,5 +349,6 @@ select.sx-input {
 .site .accent-serif { font-style: normal; font-weight: 800; color: inherit; }
 .site .chip { border-radius: 0; }
 
-/* The chat button is ink, so it needs an edge to show up on the navy bands. */
-.site button.fixed[aria-label$="chat"] { border: 2px solid #fff; }
+/* The chat button is ink, so it needs an edge to show up on the navy bands.
+   Its name ends in "chat" or "AI assistant", depending on the widget in use. */
+.site button.fixed:is([aria-label$="chat"], [aria-label$="AI assistant"]) { border: 2px solid #fff; }
