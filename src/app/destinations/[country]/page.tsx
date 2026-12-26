@@ -1,11 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowUpRight, Check, GraduationCap } from "lucide-react";
-import PageHero from "@/components/ui/PageHero";
-import Section from "@/components/ui/Section";
-import SectionHeading from "@/components/ui/SectionHeading";
-import Reveal from "@/components/ui/Reveal";
+import { CallToAction, PageTop, RouteLine } from "@/components/site/parts";
 import {
   COUNTRY_GUIDES,
   COUNTRY_SLUGS,
@@ -95,159 +91,75 @@ export default async function CountryGuidePage({
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
 
-      <PageHero
-        eyebrow={`${guide.flag} Study in ${guide.name}`}
-        title={guide.heading}
-        lede={guide.intro}
-      >
-        <div className="flex flex-wrap gap-3">
-          <Link
-            href="/book"
-            className="group inline-flex h-13 items-center gap-2 rounded-full bg-accent px-7 py-3.5 font-semibold text-white transition-transform hover:-translate-y-0.5"
-          >
-            Book a free consultation
-            <ArrowUpRight className="h-5 w-5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-          </Link>
-          <Link
-            href="/eligibility"
-            className="inline-flex h-13 items-center rounded-full border border-line-strong px-7 py-3.5 font-semibold text-ink transition-colors hover:border-accent hover:text-accent"
-          >
-            Check your eligibility
-          </Link>
+      <PageTop title={guide.heading} lead={guide.intro} width="18ch">
+        <div className="sx-row mt-8">
+          <Link href="/book" className="sx-btn">Book a free consultation</Link>
+          <Link href="/eligibility" className="sx-btn sx-btn-o">Check where you qualify</Link>
         </div>
-      </PageHero>
-
-      {/* Stats band */}
-      <section className="border-y border-line bg-surface">
-        <div className="container-edge grid grid-cols-2 gap-px overflow-hidden md:grid-cols-4">
+        <dl className="sx-facts sx-rule mt-12 pt-6">
           {guide.stats.map((s) => (
-            <div key={s.label} className="px-2 py-8 text-center">
-              <p className="font-display text-2xl font-semibold text-ink md:text-3xl">{s.value}</p>
-              <p className="mt-1 text-xs uppercase tracking-wide text-faint">{s.label}</p>
+            <div key={s.label}>
+              <dt>{s.label}</dt>
+              <dd>{s.value}</dd>
             </div>
           ))}
-        </div>
-      </section>
+        </dl>
+      </PageTop>
 
-      {/* Why */}
-      <Section alt>
-        <SectionHeading
-          eyebrow={`Why ${guide.name}`}
-          title={`Why Bangladeshi students choose ${guide.name}`}
-        />
-        <div className="mt-12 grid gap-6 sm:grid-cols-2">
-          {guide.why.map((w, i) => (
-            <Reveal key={w.title} delay={(i % 2) * 0.08}>
-              <div className="h-full rounded-2xl border border-line bg-surface p-6">
-                <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-accent-soft text-accent">
-                  <Check className="h-5 w-5" strokeWidth={2.5} />
-                </span>
-                <h3 className="mt-4 font-display text-lg font-semibold text-ink">{w.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted">{w.desc}</p>
+      <section>
+        <div className="sx-wrap sx-sec">
+          <h2 className="sx-h2 mb-[clamp(28px,3.4vw,48px)] max-w-[20ch]">Why students from Bangladesh choose {guide.name}</h2>
+          <div className="sx-rows">
+            {guide.why.map((w) => (
+              <div key={w.title} className="sx-q">
+                <h3 className="sx-h3 sx-q-h">{w.title}</h3>
+                <p className="text-[19px]">{w.desc}</p>
               </div>
-            </Reveal>
-          ))}
-        </div>
-      </Section>
-
-      {/* Universities */}
-      <Section>
-        <SectionHeading
-          eyebrow="Universities"
-          title={`Popular universities in ${guide.name}`}
-          lede={`Programmes our students commonly apply to across ${guide.name}. We match you to the ones where your profile is genuinely competitive.`}
-        />
-        <div className="mt-10 flex flex-wrap gap-3">
-          {guide.universities.map((u) => (
-            <span
-              key={u}
-              className="inline-flex items-center gap-2 rounded-full border border-line bg-surface px-4 py-2 text-sm text-ink"
-            >
-              <GraduationCap className="h-4 w-4 text-accent" strokeWidth={2} />
-              {u}
-            </span>
-          ))}
-        </div>
-      </Section>
-
-      {/* Process */}
-      <Section dark>
-        <SectionHeading
-          onDark
-          eyebrow="How it works"
-          title={`Your ${guide.name} journey, step by step`}
-        />
-        <ol className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {guide.process.map((p, i) => (
-            <Reveal key={p.step} delay={(i % 3) * 0.08}>
-              <li className="h-full rounded-2xl border border-white/10 bg-white/[0.03] p-6">
-                <span className="font-display text-3xl font-semibold text-accent-bright">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
-                <h3 className="mt-3 font-display text-lg font-semibold text-on-ink">{p.step}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-on-ink-muted">{p.desc}</p>
-              </li>
-            </Reveal>
-          ))}
-        </ol>
-      </Section>
-
-      {/* FAQ */}
-      <Section alt as="div">
-        <SectionHeading
-          align="center"
-          eyebrow="FAQ"
-          title={`Studying in ${guide.name} — your questions answered`}
-          className="mx-auto"
-        />
-        <div className="mx-auto mt-12 max-w-3xl divide-y divide-line rounded-2xl border border-line bg-surface">
-          {guide.faqs.map((f) => (
-            <details key={f.q} className="group px-6 py-5">
-              <summary className="flex cursor-pointer items-center justify-between gap-4 font-medium text-ink marker:content-none">
-                {f.q}
-                <span className="text-accent transition-transform group-open:rotate-45">+</span>
-              </summary>
-              <p className="mt-3 text-sm leading-relaxed text-muted">{f.a}</p>
-            </details>
-          ))}
-        </div>
-      </Section>
-
-      {/* Final CTA */}
-      <Section>
-        <div className="rounded-3xl bg-ink-surface px-8 py-14 text-center text-on-ink md:px-16 md:py-20">
-          <h2 className="h2 mx-auto max-w-2xl text-balance text-on-ink">
-            Ready to start your{" "}
-            <span className="accent-serif !text-accent-bright">{guide.name}</span> journey?
-          </h2>
-          <p className="lede mx-auto mt-5 max-w-xl !text-on-ink-muted">
-            Talk to a mentor who has actually studied in Europe. Honest advice, no pressure.
-          </p>
-          <Link
-            href="/book"
-            className="mt-8 inline-flex h-13 items-center gap-2 rounded-full bg-accent px-8 py-3.5 font-semibold text-white transition-transform hover:-translate-y-0.5"
-          >
-            Book a free consultation
-            <ArrowUpRight className="h-5 w-5" />
-          </Link>
-        </div>
-
-        {/* Internal links to other destinations */}
-        <div className="mt-14">
-          <p className="text-center text-xs uppercase tracking-wide text-faint">Other destinations</p>
-          <div className="mt-5 flex flex-wrap justify-center gap-3">
-            {others.map((o) => (
-              <Link
-                key={o.slug}
-                href={`/destinations/${o.slug}`}
-                className="inline-flex items-center gap-2 rounded-full border border-line px-4 py-2 text-sm text-ink transition-colors hover:border-accent hover:text-accent"
-              >
-                <span aria-hidden>{o.flag}</span> Study in {o.name}
-              </Link>
             ))}
           </div>
         </div>
-      </Section>
+      </section>
+
+      <section className="sx-navy">
+        <div className="sx-wrap sx-sec">
+          <h2 className="sx-h2 mb-[clamp(40px,5vw,72px)] max-w-[18ch]">Your route to {guide.name}</h2>
+          <RouteLine stops={guide.process.map((p) => ({ name: p.step, note: p.desc, color: "var(--color-route)" }))} />
+        </div>
+      </section>
+
+      <section>
+        <div className="sx-wrap sx-sec">
+          <h2 className="sx-h2 max-w-[18ch]">Universities our students apply to</h2>
+          <p className="sx-body mt-5">We match you to the ones where your profile is genuinely competitive.</p>
+          <ul className="mt-8 grid gap-x-12 border-b-2 border-ink md:grid-cols-2">
+            {guide.universities.map((u) => (
+              <li key={u} className="sx-rule py-4 text-[20px] font-bold">{u}</li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <div className="sx-wrap pb-[clamp(60px,7.5vw,108px)]">
+          <h2 className="sx-h2 mb-[clamp(28px,3.4vw,48px)]">Questions about {guide.name}</h2>
+          <div className="sx-rows">
+            {guide.faqs.map((f) => (
+              <div key={f.q} className="sx-q !items-start">
+                <h3 className="sx-h3 sx-q-h">{f.q}</h3>
+                <p className="text-[19px]">{f.a}</p>
+              </div>
+            ))}
+          </div>
+          <p className="mt-10 flex flex-wrap items-baseline gap-x-6 gap-y-2 text-[19px]">
+            <span>Compare with</span>
+            {others.map((o) => (
+              <Link key={o.slug} href={`/destinations/${o.slug}`} className="sx-link">{o.name}</Link>
+            ))}
+          </p>
+        </div>
+      </section>
+
+      <CallToAction title={`Ready to start your ${guide.name} application?`} />
     </>
   );
 }

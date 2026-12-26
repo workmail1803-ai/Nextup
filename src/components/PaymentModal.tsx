@@ -290,7 +290,7 @@ export default function PaymentModal({
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full rounded-full bg-ink py-3.5 font-semibold text-on-ink transition-[transform,background-color] hover:bg-[#2a241c] active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-60"
+                    className="sx-btn w-full"
                   >
                     {isSubmitting ? "Submitting…" : "Confirm enrollment"}
                   </button>

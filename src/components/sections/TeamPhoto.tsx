@@ -1,11 +1,9 @@
 "use client";
 
 // =============================================================================
-// TeamPhoto — the one team photograph, shown in two places at two crops.
+// TeamPhoto — the one team photograph.
 //
-// The home page frames it 4:3 and the About page 21:9. Both read the same
-// `team_photo` row, so an admin uploads once and both update; a second key
-// would mean two uploads and, eventually, two different teams on one site.
+// Shown on the About page, read from the `team_photo` row an admin uploads.
 //
 // Until a photo exists this keeps the drawn placeholder rather than collapsing
 // the frame, so the band reads as intentionally unfinished rather than broken.
@@ -47,7 +45,7 @@ export default function TeamPhoto({
 
   return (
     <div
-      className={`${aspect} overflow-hidden rounded-2xl border border-line bg-gradient-to-br from-[#efe7d9] to-[#e3d8c4] shadow-[var(--shadow-md)]`}
+      className={`${aspect} overflow-hidden bg-[var(--color-placeholder)]`}
     >
       {photo ? (
         // eslint-disable-next-line @next/next/no-img-element
@@ -59,7 +57,7 @@ export default function TeamPhoto({
           decoding="async"
         />
       ) : (
-        <div className="flex h-full flex-col items-center justify-center text-center text-accent-ink/50">
+        <div className="flex h-full flex-col items-center justify-center text-center text-muted">
           <ImageIcon className="h-10 w-10" strokeWidth={1.5} />
           <p className="mt-3 px-8 text-sm font-medium">
             {placeholderPrefix}

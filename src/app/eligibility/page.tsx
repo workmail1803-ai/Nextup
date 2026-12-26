@@ -1,66 +1,51 @@
 "use client";
 
 import { useState } from "react";
-import { motion } from "framer-motion";
-import { Compass, Sparkles } from "lucide-react";
-import PageHero from "@/components/ui/PageHero";
-import MatchWizard from "@/components/eligibility/MatchWizard";
-import UniversityExplorer from "@/components/eligibility/UniversityExplorer";
+import dynamic from "next/dynamic";
+import { evaluate } from "@/lib/eligibility/evaluate";
+import type { ApplicantProfile } from "@/lib/eligibility/types";
+import ProfileForm from "@/components/site/eligibility/ProfileForm";
+import Matches from "@/components/site/eligibility/Matches";
+import { CallToAction } from "@/components/site/parts";
 
-type Mode = "explore" | "match";
-
-const modes: { value: Mode; label: string; Icon: typeof Compass }[] = [
-  { value: "explore", label: "Explore universities", Icon: Compass },
-  { value: "match", label: "Match my profile", Icon: Sparkles },
-];
+// The directory carries about 10,000 universities. Loading it separately lets
+// the form above answer taps first on a slow phone.
+const Directory = dynamic(() => import("@/components/site/eligibility/Directory"));
 
 export default function EligibilityPage() {
-  const [mode, setMode] = useState<Mode>("explore");
+  const [profile, setProfile] = useState<ApplicantProfile | null>(null);
+  const [country, setCountry] = useState("all");
+  const [result, setResult] = useState<ReturnType<typeof evaluate> | null>(null);
+
+  function check(p: ApplicantProfile) {
+    setProfile(p);
+    setResult(evaluate(p));
+  }
 
   return (
     <>
-      <PageHero
-        eyebrow="Eligibility & university finder"
-        title={
-          <>
-            Where you can study, <span className="accent-serif">honestly mapped.</span>
-          </>
-        }
-        lede="Browse universities across Italy, Lithuania and beyond — tuition, intakes, language and the visa process, each linked to its official source. Or match your IELTS, SSC/HSC and CGPA to programs you actually qualify for. Everything runs in your browser; nothing is sent anywhere."
-      />
-
-      <div className="bg-paper pb-24">
-        {/* Mode toggle */}
-        <div className="container-edge mb-10 flex justify-center">
-          <div className="inline-flex flex-wrap gap-1 rounded-full border border-line bg-paper-2 p-1">
-            {modes.map((m) => {
-              const active = m.value === mode;
-              return (
-                <button
-                  key={m.value}
-                  type="button"
-                  onClick={() => setMode(m.value)}
-                  className={`relative inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-colors ${
-                    active ? "text-on-ink" : "text-muted hover:text-ink"
-                  }`}
-                >
-                  {active && (
-                    <motion.span
-                      layoutId="mode-active"
-                      className="absolute inset-0 rounded-full bg-ink"
-                      transition={{ type: "spring", stiffness: 380, damping: 32 }}
-                    />
-                  )}
-                  <m.Icon className="relative h-4 w-4" strokeWidth={2} />
-                  <span className="relative">{m.label}</span>
-                </button>
-              );
-            })}
+      <section className="sx-yellow">
+        <div className="sx-wrap sx-top">
+          <div className="sx-two [--sx-cols:minmax(0,.9fr)_minmax(0,1.1fr)]">
+            <div>
+              <h1 className="sx-h1-side">Where can your grades take you?</h1>
+              <p className="sx-lead mt-[26px]">
+                Enter your results and see which programmes fit your profile. It&apos;s free, and you don&apos;t need an
+                account.
+              </p>
+            </div>
+            <div className="sx-panel self-start">
+              <ProfileForm onSubmit={check} />
+            </div>
           </div>
         </div>
+      </section>
 
-        {mode === "explore" ? <UniversityExplorer /> : <MatchWizard />}
-      </div>
+      {profile && result && <Matches profile={profile} result={result} onShowCountry={setCountry} />}
+
+      <Directory country={country} onCountryChange={setCountry} />
+
+      <CallToAction title="Not sure what your results mean? Ask us." />
     </>
   );
 }

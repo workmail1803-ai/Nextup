@@ -1,9 +1,29 @@
 import type { Metadata } from "next";
-import { Fraunces, IBM_Plex_Mono, Inter } from "next/font/google";
+import { Anek_Bangla, Archivo, Fraunces, IBM_Plex_Mono, Inter } from "next/font/google";
 import JsonLd from "@/components/JsonLd";
 import Providers from "./providers";
 import { TopChrome, BottomChrome } from "@/components/chrome/SiteChrome";
+import SiteFrame from "@/components/chrome/SiteFrame";
 import "./globals.css";
+import "../styles/site.css";
+
+// Public site. Archivo carries a width axis: headings are set wide (125%).
+const archivo = Archivo({
+  variable: "--font-archivo",
+  subsets: ["latin"],
+  axes: ["wdth"],
+  display: "swap",
+});
+
+const anekBangla = Anek_Bangla({
+  variable: "--font-bangla",
+  subsets: ["bengali"],
+  display: "swap",
+  preload: false,
+});
+
+// The three faces below belong to the student portal and staff tools. They are
+// not preloaded, so visitors to the public site never download them.
 
 const fraunces = Fraunces({
   variable: "--font-fraunces",
@@ -11,6 +31,7 @@ const fraunces = Fraunces({
   weight: ["400", "500", "600", "700"],
   style: ["normal", "italic"],
   display: "swap",
+  preload: false,
 });
 
 // Utility face for the student portal: reference numbers, dates, statuses.
@@ -21,12 +42,14 @@ const plexMono = IBM_Plex_Mono({
   subsets: ["latin"],
   weight: ["400", "500", "600"],
   display: "swap",
+  preload: false,
 });
 
 const inter = Inter({
   variable: "--font-inter",
   subsets: ["latin"],
   display: "swap",
+  preload: false,
 });
 
 export const metadata: Metadata = {
@@ -96,7 +119,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${fraunces.variable} ${inter.variable} ${plexMono.variable}`}
+      className={`${archivo.variable} ${anekBangla.variable} ${fraunces.variable} ${inter.variable} ${plexMono.variable}`}
       data-scroll-behavior="smooth"
     >
       <body className="antialiased">
@@ -108,9 +131,11 @@ export default function RootLayout({
           Skip to content
         </a>
         <Providers>
-          <TopChrome />
-          <main id="main">{children}</main>
-          <BottomChrome />
+          <SiteFrame>
+            <TopChrome />
+            <main id="main">{children}</main>
+            <BottomChrome />
+          </SiteFrame>
         </Providers>
       </body>
     </html>

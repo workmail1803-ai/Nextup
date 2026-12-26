@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Eligibility Check — Match Your Profile to Global Programs",
   description:
-    "Enter your IELTS, SSC/HSC and CGPA to instantly see which universities across Europe, North America, Asia and beyond you qualify for — with clear pathways where you fall short. Free, private, runs in your browser.",
+    "Enter your HSC GPA or CGPA and your English score to see which study-abroad programmes fit your profile, and browse over 10,000 universities by country, tuition and IELTS. Free, and your answers stay in your browser.",
   alternates: {
     canonical: "https://nextupmentor.com/eligibility",
   },

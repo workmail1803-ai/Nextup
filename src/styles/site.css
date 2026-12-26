@@ -1,0 +1,353 @@
+/* ============================================================================
+   Public site — "Departures"
+   Everything here is scoped to .site, which SiteFrame puts around public routes
+   only. The admin, CRM and student portal have their own stylesheets and are
+   not affected.
+
+   Yellow ground, navy ink, one route blue taken from the logo. Archivo for
+   English (wide for headings), Anek Bangla for Bangla. Square corners, 2px
+   rules, no shadows: a printed railway timetable.
+   ============================================================================ */
+
+/* Same order Tailwind declares, so spacing utilities can adjust these classes. */
+@layer theme, base, components, utilities;
+
+.site {
+  --color-signal: #ffd400;
+  --color-route: #0088ff;
+  --color-free: #b00015; /* only where tuition can be zero, always underlined */
+  --color-focus: #0060bf;
+  --color-placeholder: #e4eaf3;
+
+  /* The names the rest of the public code already uses, re-pointed. */
+  --color-paper: #ffffff;
+  --color-paper-2: #eef2f8;
+  --color-surface: #ffffff;
+  --color-ink-surface: #000f32;
+  --color-ink: #000f32;
+  --color-muted: #46526e;
+  --color-faint: #5a6580;
+  --color-on-ink: #ffffff;
+  --color-on-ink-muted: #d3deef;
+  --color-line: #b4bccb;
+  --color-line-strong: #000f32;
+  --color-accent: #000f32;
+  --color-accent-2: #0b2f7a;
+  --color-accent-bright: #ffd400;
+  --color-accent-soft: #ffd400;
+  --color-accent-ink: #000f32;
+
+  --font-sans: var(--font-archivo), "Helvetica Neue", Arial, sans-serif;
+  --font-display: var(--font-archivo), "Helvetica Neue", Arial, sans-serif;
+
+  --radius: 0;
+  --radius-xs: 0;
+  --radius-sm: 0;
+  --radius-md: 0;
+  --radius-lg: 0;
+  --radius-xl: 0;
+  --radius-2xl: 0;
+  --radius-3xl: 0;
+  --radius-4xl: 0;
+  --shadow-xs: 0 0 #0000;
+  --shadow-sm: 0 0 #0000;
+  --shadow-md: 0 0 #0000;
+  --shadow-lg: 0 0 #0000;
+  --shadow-accent: 0 0 #0000;
+
+  position: relative;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-feature-settings: normal;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+html:has(.site) {
+  scrollbar-color: #000f32 #ffd400;
+}
+body:has(.site) {
+  background: #ffd400;
+}
+.site ::selection {
+  background: var(--color-ink);
+  color: var(--color-signal);
+}
+.site :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+  border-radius: 0;
+}
+
+/* globals.css gives every element a pale border colour from outside any layer,
+   which outranks everything layered. On the public site that rule becomes an
+   ordinary default, so the classes below and Tailwind's own can set borders. */
+@layer base {
+  .site *, .site ::before, .site ::after { border-color: var(--color-line); }
+}
+.site *, .site ::before, .site ::after { border-color: revert-layer; }
+
+@layer components {
+/* — Layout ------------------------------------------------------------------ */
+.sx-wrap {
+  width: 100%;
+  max-width: 1296px;
+  margin-inline: auto;
+  padding-inline: clamp(20px, 5vw, 72px);
+}
+.sx-sec { padding-block: clamp(60px, 7.5vw, 108px); }
+.sx-top { padding-block: clamp(20px, 2.4vw, 34px) clamp(52px, 5.6vw, 80px); }
+.sx-yellow { background: var(--color-signal); }
+.sx-navy { background: var(--color-ink-surface); color: var(--color-on-ink); }
+.sx-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.sx-rule { border-top: 2px solid currentColor; }
+.sx-two {
+  display: grid;
+  grid-template-columns: var(--sx-cols, minmax(0, 1fr) minmax(0, 1fr));
+  gap: 48px clamp(40px, 6vw, 88px);
+}
+.sx-three {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 48px clamp(28px, 3.4vw, 48px);
+}
+
+/* — Type -------------------------------------------------------------------- */
+.site :where(p, li, dd, td) { text-wrap: pretty; } /* no single word left on a last line */
+.sx-display, .sx-h1, .sx-h1-side, .sx-h2, .sx-h3, .sx-cta-h {
+  margin: 0;
+  font-stretch: 125%;
+  font-weight: 800;
+  text-wrap: balance;
+}
+.sx-display { font-size: clamp(54px, 8.1vw, 117px); line-height: 0.94; letter-spacing: -0.035em; }
+/* Smaller below 390px, so a long word like "applications" fits a small phone. */
+.sx-h1 { font-size: max(min(11.2vw, 44px), min(6.5vw, 94px)); line-height: 0.97; letter-spacing: -0.035em; }
+.sx-h1-side { font-size: clamp(44px, 5.4vw, 78px); line-height: 0.97; letter-spacing: -0.035em; }
+.sx-h2 { font-size: clamp(34px, 4.4vw, 62px); line-height: 1.02; letter-spacing: -0.03em; }
+.sx-cta-h { font-size: clamp(36px, 5.2vw, 74px); line-height: 1.02; letter-spacing: -0.03em; }
+.sx-h3 { font-size: clamp(27px, 2.3vw, 33px); line-height: 1.08; letter-spacing: -0.02em; }
+.sx-q-h { font-size: clamp(24px, 2vw, 28px); }
+.sx-bn {
+  font-family: var(--font-bangla), "Hind Siliguri", "Nirmala UI", sans-serif;
+  font-stretch: 100%;
+  font-size: clamp(40px, 4.9vw, 70px);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+.sx-lead { max-width: 56ch; margin: 0; font-size: clamp(18px, 1.45vw, 21px); font-weight: 500; }
+.sx-body { font-size: 19px; max-width: 58ch; }
+.sx-small { font-size: 16px; }
+.sx-muted { color: var(--color-muted); }
+.sx-navy .sx-muted { color: var(--color-on-ink-muted); }
+.sx-free {
+  color: var(--color-free);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+.sx-link { font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+
+/* — Buttons ----------------------------------------------------------------- */
+.sx-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 54px;
+  padding: 0 24px;
+  border: 2px solid var(--color-ink);
+  background: var(--color-ink);
+  color: var(--color-on-ink);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 160ms ease-out, color 160ms ease-out, border-color 160ms ease-out;
+}
+.sx-btn:hover { background: var(--color-accent-2); border-color: var(--color-accent-2); }
+.sx-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.sx-btn-o { background: transparent; color: inherit; border-color: currentColor; }
+.sx-btn-o:hover { background: var(--color-ink); border-color: var(--color-ink); color: var(--color-on-ink); }
+.sx-btn-s { min-height: 48px; padding: 0 16px; }
+
+/* — Header and footer ------------------------------------------------------- */
+.sx-header { position: relative; z-index: 45; background: var(--color-signal); }
+.sx-header-in { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-block: 18px; }
+.sx-nav { display: flex; align-items: center; gap: clamp(16px, 2.2vw, 32px); font-size: 17px; font-weight: 600; white-space: nowrap; }
+.sx-nav a:not(.sx-btn) { display: inline-flex; align-items: center; min-height: 44px; }
+.sx-nav a:not(.sx-btn):hover, .sx-nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 8px;
+}
+.sx-menu { position: absolute; left: clamp(20px, 5vw, 72px); right: clamp(20px, 5vw, 72px); top: 92px; border: 2px solid var(--color-ink); background: #fff; padding: 10px 20px; }
+.sx-menu a:not(.sx-btn) { display: flex; align-items: center; min-height: 48px; font-size: 19px; font-weight: 600; }
+.sx-menu a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; }
+/* The seven links and the button need this much room to stay on one line. */
+@media (max-width: 1180px) { .sx-nav { display: none; } }
+@media (min-width: 1181px) { .sx-menu, .sx-btn.sx-menu-btn { display: none; } }
+.sx-footer-in { padding-block: 28px 44px; border-top: 2px solid var(--color-ink); }
+.sx-foot { display: grid; grid-template-columns: 200px minmax(0, 1fr) auto; gap: 28px 48px; align-items: start; font-size: 17px; }
+.sx-foot-links { display: flex; flex-wrap: wrap; gap: 4px 28px; font-weight: 600; }
+.sx-foot-links a { display: inline-flex; align-items: center; min-height: 32px; }
+.sx-foot a:hover, .sx-foot-low a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.sx-foot-low { display: flex; flex-wrap: wrap; gap: 6px 24px; margin-top: 32px; font-size: 15px; }
+
+/* — Timetable --------------------------------------------------------------- */
+.sx-table { width: 100%; border-collapse: collapse; border-bottom: 2px solid var(--color-ink); font-variant-numeric: tabular-nums; }
+.sx-table tr { border-top: 2px solid var(--color-ink); }
+.sx-table thead tr { border-top: 0; }
+.sx-table thead { font-size: 15px; }
+.sx-table thead th { font-weight: 600; }
+.sx-table th, .sx-table td { padding: 15px 22px 15px 0; text-align: left; vertical-align: middle; }
+.sx-table caption { padding-bottom: 12px; text-align: left; font-size: 16px; font-weight: 600; }
+.sx-place { font-size: clamp(32px, 2.8vw, 40px); font-stretch: 125%; font-weight: 800; line-height: 1.05; letter-spacing: -0.02em; }
+.sx-place a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 5px; }
+.sx-table .sx-us { padding-left: 28px; background: var(--color-signal); font-weight: 700; }
+
+/* — One flap of the departure board ---------------------------------------- */
+.sx-status { display: inline-block; padding: 5px 11px; border: 2px solid var(--color-ink); background: var(--color-ink); color: var(--color-signal); font-size: 16px; font-weight: 700; line-height: 1.3; font-variant-numeric: tabular-nums; }
+.sx-status[data-status="soon"] { background: transparent; color: inherit; border-color: currentColor; }
+.sx-status[data-status="barred"] { background: var(--color-muted); border-color: var(--color-muted); color: #fff; }
+.sx-status[data-status="none"], .sx-status[data-status="closed"] { padding-inline: 0; border-color: transparent; background: transparent; color: var(--color-muted); font-weight: 500; }
+
+/* — Question rows ----------------------------------------------------------- */
+.sx-rows { border-bottom: 2px solid var(--color-ink); }
+.sx-q { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 6px 56px; align-items: center; padding: 24px 0; border-top: 2px solid var(--color-ink); }
+
+/* — Route line -------------------------------------------------------------- */
+.sx-line { display: grid; grid-template-columns: repeat(var(--stops), minmax(0, 1fr)); margin: 0; padding: 0; list-style: none; }
+.sx-line li { position: relative; padding: 28px 16px 0 0; border-top: 10px solid var(--stop, var(--color-ink)); }
+.sx-line li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: -20px;
+  width: 30px;
+  height: 30px;
+  border: 7px solid var(--stop, var(--color-ink));
+  border-radius: 50%;
+  background: #fff;
+}
+.sx-line b { display: block; font-size: clamp(16px, 1.45vw, 19px); line-height: 1.25; }
+.sx-line small { display: block; margin-top: 5px; font-size: 16px; line-height: 1.45; }
+.sx-zone { position: absolute; left: 0; top: -68px; white-space: nowrap; font-size: 19px; font-weight: 700; }
+.sx-line-end li:last-child { width: 30px; white-space: nowrap; }
+
+/* — Package fares ----------------------------------------------------------- */
+.sx-fare, .sx-fare-head { display: grid; grid-template-columns: clamp(250px, 24.4vw, 316px) minmax(0, 1fr); gap: 0 24px; align-items: start; }
+.sx-fare { padding: 26px 0 24px; border-top: 2px solid var(--color-ink); }
+.sx-track { position: relative; height: 26px; margin-top: 6px; }
+.sx-bar { position: absolute; top: 0; height: 26px; padding-left: 16px; background: var(--color-ink); color: #fff; font-size: 15px; font-weight: 700; line-height: 26px; }
+.sx-due { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin-top: 12px; font-size: 16px; line-height: 1.35; }
+.sx-due b { display: block; font-size: clamp(16px, 1.45vw, 19px); white-space: nowrap; }
+.sx-inc { margin: 22px 0 28px; padding: 0; border-bottom: 1.5px solid var(--color-line); list-style: none; }
+.sx-inc li { padding: 10px 0; border-top: 1.5px solid var(--color-line); }
+
+/* — Destinations ------------------------------------------------------------ */
+.sx-country { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 2fr); gap: 20px 48px; padding: 38px 0; border-top: 2px solid var(--color-ink); scroll-margin-top: 24px; }
+.sx-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px 24px; margin: 0; }
+.sx-facts dt { font-size: 15px; font-weight: 500; }
+.sx-facts dd { margin: 2px 0 0; font-size: 20px; font-weight: 700; line-height: 1.25; }
+
+/* — Disclosure -------------------------------------------------------------- */
+.sx-more > summary { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; cursor: pointer; font-weight: 700; list-style: none; }
+.sx-more > summary::-webkit-details-marker { display: none; }
+.sx-more > summary::after { content: "+"; font-size: 24px; line-height: 1; }
+.sx-more[open] > summary::after { content: "\2212"; }
+
+/* — Forms ------------------------------------------------------------------- */
+.sx-panel { border: 2px solid var(--color-ink); background: #fff; padding: clamp(22px, 2.6vw, 36px); }
+.sx-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 24px; }
+.sx-full { grid-column: 1 / -1; }
+.sx-field { display: grid; align-content: start; gap: 8px; min-width: 0; margin: 0; padding: 0; border: 0; font-size: 16px; font-weight: 600; }
+.sx-field > legend { padding: 0; margin-bottom: 8px; }
+.sx-hint { font-weight: 500; color: var(--color-muted); }
+.sx-input {
+  width: 100%;
+  min-height: 54px;
+  padding: 0 16px;
+  border: 2px solid var(--color-ink);
+  border-radius: 0;
+  background: #fff;
+  color: var(--color-ink);
+  font-size: 17px;
+  font-weight: 500;
+}
+.sx-input::placeholder { color: var(--color-muted); opacity: 1; }
+textarea.sx-input { min-height: 132px; padding-block: 14px; resize: vertical; }
+select.sx-input {
+  appearance: none;
+  padding-right: 44px;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10' fill='none' stroke='%23000f32' stroke-width='2.5'%3E%3Cpath d='m2 2 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 16px center;
+}
+.sx-seg { display: flex; flex-wrap: wrap; gap: 8px; }
+.sx-chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 16px;
+  border: 2px solid var(--color-ink);
+  background: #fff;
+  color: var(--color-ink);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 140ms ease-out, color 140ms ease-out;
+}
+.sx-chip:hover { background: var(--color-paper-2); }
+.sx-chip[aria-pressed="true"], .sx-chip[aria-current="page"], .sx-chip:has(input:checked) { background: var(--color-ink); color: #fff; }
+.sx-alert { border: 2px solid var(--color-free); background: #fff; padding: 12px 16px; color: var(--color-free); font-size: 17px; font-weight: 600; }
+.sx-pick { display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; gap: 4px 20px; align-items: center; width: 100%; padding: 22px 0; border-top: 2px solid var(--color-ink); text-align: left; cursor: pointer; }
+.sx-dot { width: 28px; height: 28px; border: 3px solid var(--color-ink); border-radius: 50%; background: #fff; }
+.sx-pick:hover .sx-dot { background: var(--color-paper-2); }
+.sx-pick:has(input:checked) .sx-dot { border-width: 9px; background: #fff; }
+.sx-pick:has(input:focus-visible), .sx-chip:has(input:focus-visible) { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+.sx-step { --sx-cols: minmax(0, 0.7fr) minmax(0, 1.3fr); min-width: 0; margin: 0; padding: 0; border: 0; }
+
+/* — Small screens ----------------------------------------------------------- */
+.sx-narrow { display: none !important; }
+@media (max-width: 900px) {
+  .sx-narrow { display: revert !important; }
+  .sx-btn.sx-narrow { display: inline-flex !important; }
+  .sx-wide { display: none !important; }
+  .sx-row > .sx-btn { flex: 1 1 100%; }
+
+  .sx-two, .sx-three, .sx-q, .sx-country, .sx-foot { grid-template-columns: minmax(0, 1fr); }
+  .sx-facts { grid-template-columns: 1fr 1fr; }
+
+  .sx-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .sx-table, .sx-table tbody, .sx-table caption { display: block; }
+  .sx-table tr { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 20px; padding: 20px 0; }
+  .sx-table th, .sx-table td { padding: 0; }
+  .sx-table .sx-full { grid-column: 1 / -1; }
+  .sx-table td::before { content: attr(data-label); display: block; font-size: 15px; font-weight: 500; }
+  .sx-table .sx-us { padding: 14px 16px; }
+
+  .sx-line { grid-template-columns: minmax(0, 1fr); padding-left: 10px; }
+  .sx-line li { padding: 0 0 30px 32px; border-top: 0; border-left: 10px solid var(--stop, var(--color-ink)); }
+  .sx-line li::before { left: -20px; top: 0; }
+  .sx-line b { font-size: 19px; }
+  .sx-zone { position: static; display: block; margin-bottom: 14px; }
+  .sx-line-end li:last-child { width: auto; }
+
+  .sx-pick { grid-template-columns: 30px minmax(0, 1fr); }
+  .sx-pick > :nth-child(n + 3) { grid-column: 2; } /* the first child is the hidden radio */
+}
+@media (max-width: 560px) {
+  .sx-form { grid-template-columns: minmax(0, 1fr); }
+}
+
+} /* end @layer components */
+
+/* — Older public components that still use the shared class names ----------- */
+.site .card { border: 2px solid var(--color-ink); border-radius: 0; box-shadow: none; }
+.site .display, .site .h1, .site .h2, .site .h3, .site .font-display { font-stretch: 125%; font-weight: 800; letter-spacing: -0.03em; }
+.site .accent-serif { font-style: normal; font-weight: 800; color: inherit; }
+.site .chip { border-radius: 0; }
+
+/* The chat button is ink, so it needs an edge to show up on the navy bands. */
+.site button.fixed[aria-label$="chat"] { border: 2px solid #fff; }

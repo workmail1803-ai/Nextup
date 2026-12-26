@@ -56,7 +56,7 @@ export const COUNTRY_GUIDES: CountryGuide[] = [
       { title: "Low or no tuition", desc: "Public universities are heavily state-funded; many students pay only regional taxes, and low-income applicants often pay nothing." },
       { title: "DSU regional scholarships", desc: "Region-based DSU grants can cover tuition, a monthly stipend, free meals, and subsidised accommodation." },
       { title: "English-taught degrees", desc: "Hundreds of Bachelor's and Master's programmes are fully in English — no Italian required to start." },
-      { title: "Schengen + work rights", desc: "Study, work part-time (up to 20h/week), and travel across 27 Schengen countries on one residence permit." },
+      { title: "Schengen + work rights", desc: "Study, work part-time (up to 20h/week), and travel across the Schengen area on one residence permit." },
     ],
     universities: [
       "University of Bologna",

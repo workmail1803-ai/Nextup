@@ -1,132 +1,131 @@
-"use client";
+import Link from "next/link";
+import { db } from "@/lib/supabase";
+import { FARE_STOPS, toFare, type Fare } from "@/lib/site/packages";
+import { CurrencyChoice, Money } from "@/components/site/Money";
+import { CallToAction, PageTop, RouteLine, WhatsAppButton } from "@/components/site/parts";
 
-import { useState, useEffect } from "react";
-import { PhoneCall, FileSearch, Send, PlaneTakeoff } from "lucide-react";
-import { db, Package } from "@/lib/supabase";
-import MentorshipCard from "@/components/MentorshipCard";
-import PageHero from "@/components/ui/PageHero";
-import Reveal from "@/components/ui/Reveal";
-import SectionHeading from "@/components/ui/SectionHeading";
-import Button from "@/components/ui/Button";
+// Prices come from the admin panel. Edits there show here within a minute.
+export const revalidate = 60;
 
-const steps = [
-  { Icon: PhoneCall, title: "Free discovery call", body: "We learn your goals, grades and budget — and tell you honestly what's realistic." },
-  { Icon: FileSearch, title: "Shortlist & apply", body: "We match programs, then build strong applications, SOPs and documents together." },
-  { Icon: Send, title: "Offer & visa", body: "Acceptance letters, financial prep and embassy-ready paperwork — step by step." },
-  { Icon: PlaneTakeoff, title: "Arrive & settle", body: "Housing, banking and pre-arrival support so your first weeks abroad go smoothly." },
-];
+const SHOWN = 7;
 
-function PackagesGrid() {
-  const [packages, setPackages] = useState<Package[]>([]);
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    db.packages
-      .getAll()
-      .then(setPackages)
-      .catch((e) => console.error("Error fetching packages:", e))
-      .finally(() => setLoading(false));
-  }, []);
-
-  if (loading) {
-    return (
-      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-        {Array.from({ length: 3 }).map((_, i) => (
-          <div key={i} className="card h-[420px] animate-pulse">
-            <div className="h-44 rounded-t-[var(--radius-lg)] bg-paper-2" />
-            <div className="space-y-3 p-6">
-              <div className="h-5 w-2/3 rounded bg-paper-2" />
-              <div className="h-4 w-full rounded bg-paper-2" />
-              <div className="h-8 w-1/3 rounded bg-paper-2" />
-            </div>
-          </div>
-        ))}
-      </div>
-    );
+async function loadFares(): Promise<Fare[]> {
+  try {
+    return (await db.packages.getAll()).map(toFare);
+  } catch (e) {
+    console.error("Could not load packages:", e);
+    return [];
   }
+}
 
-  if (packages.length === 0) {
-    return (
-      <div className="card mx-auto max-w-md p-10 text-center">
-        <p className="text-muted">Packages are being updated. Please check back shortly.</p>
-        <Button href="/contact" className="mt-6" withArrow>
-          Talk to us instead
-        </Button>
-      </div>
-    );
-  }
-
+function FareRow({ fare }: { fare: Fare }) {
   return (
-    <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-      {packages.map((pkg, index) => (
-        <Reveal key={pkg.id} delay={(index % 3) * 0.08}>
-          <MentorshipCard
-            id={pkg.id}
-            icon={pkg.icon}
-            title={pkg.title}
-            subtitle={pkg.subtitle || ""}
-            features={pkg.features}
-            price={pkg.price}
-            popular={pkg.is_popular}
-            images={pkg.images}
-            index={index}
-          />
-        </Reveal>
+    <div className="sx-fare">
+      <div>
+        <h2 className="sx-h3">{fare.title}</h2>
+        <p className="mt-1.5 text-[20px] font-bold"><Money bdt={fare.price} /></p>
+      </div>
+      <div>
+        <div className="sx-track">
+          <div className="sx-bar" style={{ left: `${fare.from * 20}%`, width: `calc(${(fare.to - fare.from) * 20}% + 30px)` }}>
+            {fare.popular && "Most popular"}
+          </div>
+        </div>
+        <div className="sx-due">
+          {FARE_STOPS.map((stop, i) => {
+            const m = fare.milestones.find((x) => x.stop === i);
+            return (
+              <span key={stop}>
+                {m && (
+                  <>
+                    <b><Money bdt={m.amount} /></b>
+                    {m.label}
+                  </>
+                )}
+              </span>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function FareCard({ fare }: { fare: Fare }) {
+  return (
+    <div className="sx-rule py-[22px]">
+      <h2 className="sx-h3 text-[clamp(26px,8.2vw,32px)]">{fare.title}</h2>
+      <p className="mt-1.5 text-[20px] font-bold">
+        <Money bdt={fare.price} />
+        {fare.popular && ". Most popular."}
+      </p>
+      <p className="mb-3 mt-2">{fare.subtitle}</p>
+      {fare.milestones.map((m) => (
+        <p key={m.label} className="flex justify-between gap-4 py-2">
+          <span className="first-letter:uppercase">{m.label}</span>
+          <b className="whitespace-nowrap"><Money bdt={m.amount} /></b>
+        </p>
       ))}
     </div>
   );
 }
 
-export default function ServicesPage() {
+export default async function ServicesPage() {
+  const fares = await loadFares();
+
   return (
     <>
-      <PageHero
-        eyebrow="Mentorship packages"
-        title={
+      <PageTop
+        title="Choose how far we travel with you."
+        lead="Every package covers a stretch of the same journey. You pay us in stages as your file moves, and you pay the university and visa fees directly."
+      >
+        {fares.length > 0 ? (
           <>
-            Support that scales to <span className="accent-serif">where you are.</span>
+            <div className="sx-wide mt-[62px]">
+              <div className="sx-fare-head">
+                <span />
+                <RouteLine stops={FARE_STOPS.map((name) => ({ name }))} end className="pb-[26px]" />
+              </div>
+              {fares.map((f) => <FareRow key={f.id} fare={f} />)}
+              <div className="sx-rule" />
+            </div>
+            <div className="sx-narrow mt-[34px] border-b-2 border-ink">
+              {fares.map((f) => <FareCard key={f.id} fare={f} />)}
+            </div>
+            <div className="mt-5 flex flex-wrap items-center justify-between gap-4">
+              <p className="sx-small">No hidden charges. Ask us about installments and available discounts.</p>
+              <CurrencyChoice />
+            </div>
           </>
-        }
-        lede="From a single document review to full end-to-end mentorship, every package is transparent — you always pay fees directly and keep control of your accounts."
-      />
-
-      <section className="bg-paper pb-8">
-        <div className="container-edge">
-          <PackagesGrid />
-        </div>
-      </section>
-
-      {/* How it works */}
-      <section className="bg-paper-2 py-20 md:py-28">
-        <div className="container-edge">
-          <SectionHeading
-            align="center"
-            eyebrow="How it works"
-            title="Four steps, start to runway"
-            lede="Whichever package you choose, the path is the same — clear, paced, and entirely in your control."
-          />
-          <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-            {steps.map((s, i) => (
-              <Reveal key={s.title} delay={i * 0.08}>
-                <div className="relative h-full rounded-2xl border border-line bg-surface p-6">
-                  <span className="font-display text-sm font-semibold text-faint">0{i + 1}</span>
-                  <span className="mt-4 inline-flex h-11 w-11 items-center justify-center rounded-xl bg-accent-soft text-accent">
-                    <s.Icon className="h-5 w-5" strokeWidth={1.75} />
-                  </span>
-                  <h3 className="mt-4 font-display text-lg font-semibold text-ink">{s.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted">{s.body}</p>
-                </div>
-              </Reveal>
-            ))}
+        ) : (
+          <div className="mt-10">
+            <p className="sx-lead mb-6">We&apos;re updating our packages. Message us and we&apos;ll send you the current prices.</p>
+            <WhatsAppButton />
           </div>
+        )}
+      </PageTop>
 
-          <Reveal delay={0.1} className="mt-14 flex justify-center">
-            <Button href="/contact" size="lg" withArrow>
-              Book your free discovery call
-            </Button>
-          </Reveal>
-        </div>
-      </section>
+      {fares.length > 0 && (
+        <section>
+          <div className="sx-wrap sx-sec">
+            <h2 className="sx-h2 mb-[clamp(32px,4vw,56px)]">What each one includes</h2>
+            <div className="sx-three">
+              {fares.map((f) => (
+                <div key={f.id} className="flex flex-col">
+                  <h3 className="sx-h3">{f.title}</h3>
+                  <p className="mt-3">{f.subtitle}</p>
+                  <ul className="sx-inc">
+                    {f.includes.slice(0, SHOWN).map((x) => <li key={x}>{x}</li>)}
+                  </ul>
+                  <Link href={`/packages/${f.id}`} className="sx-btn sx-btn-o self-start">See everything in {f.title}</Link>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      <CallToAction title="Not sure how far you need us?" action="Book a free call" />
     </>
   );
 }

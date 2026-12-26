@@ -1,137 +1,116 @@
-"use client";
-
-import { useState, useEffect } from "react";
 import Link from "next/link";
-import { Check, Wallet, GraduationCap, Globe2, ArrowRight } from "lucide-react";
-import { db, Destination } from "@/lib/supabase";
-import PageHero from "@/components/ui/PageHero";
-import Reveal from "@/components/ui/Reveal";
-import SectionHeading from "@/components/ui/SectionHeading";
-import DestinationsMap from "@/components/DestinationsMap";
-import PartnerMarquee from "@/components/PartnerMarquee";
-import { COUNTRY_SLUGS } from "@/lib/seo/countries";
+import { db, type Destination } from "@/lib/supabase";
+import { DESTINATIONS, type SiteDestination } from "@/lib/site/content";
+import RouteMap from "@/components/site/RouteMap";
+import { CallToAction, PageTop } from "@/components/site/parts";
 
-const benefits = [
-  { Icon: Wallet, title: "Affordable or free", desc: "Many public universities charge little to no tuition." },
-  { Icon: GraduationCap, title: "Globally recognised", desc: "Degrees respected by employers worldwide." },
-  { Icon: Globe2, title: "Schengen access", desc: "Travel and explore 27 countries on one visa." },
-  { Icon: Check, title: "Work while you study", desc: "Part-time work rights in most destinations." },
-];
+// Highlights come from the admin panel. Edits there show here within a minute.
+export const revalidate = 60;
 
-function DestinationsGrid() {
-  const [destinations, setDestinations] = useState<Destination[]>([]);
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    db.destinations
-      .getAll()
-      .then(setDestinations)
-      .catch(console.error)
-      .finally(() => setLoading(false));
-  }, []);
-
-  if (loading) {
-    return (
-      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-        {Array.from({ length: 3 }).map((_, i) => (
-          <div key={i} className="card h-56 animate-pulse p-6">
-            <div className="h-6 w-1/2 rounded bg-paper-2" />
-            <div className="mt-4 h-4 w-full rounded bg-paper-2" />
-            <div className="mt-2 h-4 w-3/4 rounded bg-paper-2" />
-          </div>
-        ))}
-      </div>
-    );
+async function loadAdminDestinations(): Promise<Destination[]> {
+  try {
+    return await db.destinations.getAll();
+  } catch (e) {
+    console.error("Could not load destinations:", e);
+    return [];
   }
+}
 
-  if (destinations.length === 0) {
-    return (
-      <div className="card mx-auto max-w-md p-10 text-center text-muted">
-        Destination details are being updated. Explore the map below in the meantime.
-      </div>
-    );
-  }
+const key = (name: string) => name.trim().toLowerCase();
+/** Highlights are typed by hand and often end in a stray semicolon. */
+const tidy = (items: string[] | null | undefined) =>
+  (items ?? []).map((h) => h.replace(/\s*;\s*$/, "").trim()).filter(Boolean);
 
+function Highlights({ country, items }: { country: string; items: string[] }) {
+  if (!items.length) return null;
   return (
-    <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-      {destinations.map((dest, index) => (
-        <Reveal key={dest.id} delay={(index % 3) * 0.08}>
-          <article className="card card-hover h-full p-6">
-            <div className="flex items-baseline justify-between">
-              <h3 className="font-display text-2xl font-semibold text-ink">{dest.country}</h3>
-              <span className="text-sm font-semibold text-accent">{dest.university_count}+ unis</span>
-            </div>
-            <p className="mt-3 text-sm leading-relaxed text-muted">{dest.description}</p>
-            <ul className="mt-5 space-y-2 border-t border-line pt-5">
-              {dest.highlights.map((h, i) => (
-                <li key={i} className="flex items-center gap-2.5 text-sm text-muted">
-                  <Check className="h-4 w-4 flex-none text-positive" strokeWidth={2.5} />
-                  {h}
-                </li>
-              ))}
-            </ul>
-            {COUNTRY_SLUGS.includes(dest.country.trim().toLowerCase()) && (
-              <Link
-                href={`/destinations/${dest.country.trim().toLowerCase()}`}
-                className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent transition-all hover:gap-2.5"
-              >
-                Read the {dest.country} guide
-                <ArrowRight className="h-4 w-4" />
-              </Link>
-            )}
-          </article>
-        </Reveal>
-      ))}
-    </div>
+    <details className="sx-more mt-3">
+      <summary>More about studying in {country}</summary>
+      <ul className="mt-2 grid list-disc gap-x-10 gap-y-1.5 pl-5 sm:grid-cols-2">
+        {items.map((h) => <li key={h}>{h}</li>)}
+      </ul>
+    </details>
   );
 }
 
-export default function DestinationsPage() {
+function Country({ d, highlights }: { d: SiteDestination; highlights: string[] }) {
+  return (
+    <article id={key(d.name)} className="sx-country">
+      <div>
+        <h2 className="sx-h2">{d.name}</h2>
+        {d.guide ? (
+          <Link href={`/destinations/${d.guide}`} className="sx-btn sx-btn-o mt-5">Read the {d.name} guide</Link>
+        ) : (
+          <Link href="/contact" className="sx-btn sx-btn-o mt-5">Ask about {d.name}</Link>
+        )}
+      </div>
+      <div>
+        <dl className="sx-facts">
+          <div>
+            <dt>Tuition a year</dt>
+            <dd>{d.zeroTuition ? <span className="sx-free">{d.tuition}</span> : d.tuition}</dd>
+          </div>
+          <div><dt>Living a month</dt><dd>{d.living}</dd></div>
+          <div><dt>Intake</dt><dd>{d.intake}</dd></div>
+          <div><dt>Work</dt><dd>{d.work}</dd></div>
+        </dl>
+        <p className="mt-5 max-w-[64ch] text-[19px]">{d.about}</p>
+        {d.universities && <p className="sx-muted mt-2.5">Universities include {d.universities}.</p>}
+        <Highlights country={d.name} items={highlights} />
+      </div>
+    </article>
+  );
+}
+
+export default async function DestinationsPage() {
+  const admin = await loadAdminDestinations();
+  const byName = new Map(admin.map((a) => [key(a.country), a]));
+  // Countries added in the admin panel that don't have their costs written up yet.
+  const extra = admin.filter((a) => !DESTINATIONS.some((d) => key(d.name) === key(a.country)));
+
   return (
     <>
-      <PageHero
-        eyebrow="Study destinations"
-        title={
-          <>
-            One continent, <span className="accent-serif">a dozen futures.</span>
-          </>
-        }
-        lede="Italy, Germany, Lithuania, Poland, Hungary and more — each with its own costs, culture and opportunities. Here's where our students build their lives."
+      <PageTop
+        width="15ch"
+        title="Six countries, one Schengen area."
+        lead="Each has its own costs, intakes and work rights. Compare them here, then talk to someone who has made the move."
       />
 
-      <section className="bg-paper pb-8">
-        <div className="container-edge">
-          <DestinationsGrid />
+      <section className="sx-navy">
+        <div className="sx-wrap py-[clamp(36px,4vw,56px)]">
+          <RouteMap />
+          <p className="sx-narrow text-[23px] font-bold leading-tight">
+            One residence permit lets you travel between all six, and across the rest of the Schengen area.
+          </p>
         </div>
       </section>
 
-      <DestinationsMap />
-
-      {/* Why Europe */}
-      <section className="bg-paper-2 py-20 md:py-28">
-        <div className="container-edge">
-          <SectionHeading
-            align="center"
-            eyebrow="Why Europe"
-            title="A degree, and a continent to grow in"
-          />
-          <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {benefits.map((b, i) => (
-              <Reveal key={b.title} delay={i * 0.08}>
-                <div className="h-full rounded-2xl border border-line bg-surface p-6">
-                  <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-accent-soft text-accent">
-                    <b.Icon className="h-5 w-5" strokeWidth={1.75} />
-                  </span>
-                  <h3 className="mt-4 font-display text-lg font-semibold text-ink">{b.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted">{b.desc}</p>
+      <section>
+        <div className="sx-wrap sx-sec">
+          <div className="sx-rows">
+            {DESTINATIONS.map((d) => (
+              <Country key={d.name} d={d} highlights={tidy(byName.get(key(d.name))?.highlights)} />
+            ))}
+            {extra.map((a) => (
+              <article key={a.id} id={key(a.country)} className="sx-country">
+                <div>
+                  <h2 className="sx-h2">{a.country}</h2>
+                  <Link href="/contact" className="sx-btn sx-btn-o mt-5">Ask about {a.country}</Link>
                 </div>
-              </Reveal>
+                <div>
+                  <p className="max-w-[64ch] text-[19px]">{a.description}</p>
+                  <Highlights country={a.country} items={tidy(a.highlights)} />
+                </div>
+              </article>
             ))}
           </div>
+          <p className="sx-small sx-muted mt-[18px] max-w-[75ch]">
+            Typical ranges. We confirm the exact cost and requirements for your programme before you apply.
+          </p>
         </div>
       </section>
 
-      <PartnerMarquee />
+      <CallToAction title="Can't decide? Talk it through with us." />
     </>
   );
 }
