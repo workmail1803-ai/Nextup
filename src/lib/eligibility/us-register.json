@@ -1,0 +1,4763 @@
+{
+"renamed": {
+"arcadia.edu": "Arcadia University",
+"assumption.edu": "Assumption University",
+"augsburg.edu": "Augsburg University",
+"augie.edu": "Augustana University",
+"averett.edu": "Averett University",
+"avila.edu": "Avila University",
+"bloomfield.edu": "Bloomfield College of Montclair State University",
+"bluefieldstate.edu": "Bluefield State University",
+"bluffton.edu": "Bluffton University",
+"calvin.edu": "Calvin University",
+"campbellsville.edu": "Campbellsville University",
+"canisius.edu": "Canisius University",
+"carlow.edu": "Carlow University",
+"cn.edu": "Carson-Newman University",
+"cedarville.edu": "Cedarville University",
+"chatham.edu": "Chatham University",
+"clarke.edu": "Clarke University",
+"clayton.edu": "Clayton  State University",
+"coker.edu": "Coker University",
+"mountsaintvincent.edu": "University of Mount Saint Vincent",
+"stkate.edu": "St Catherine University",
+"stfrancis.edu": "University of St Francis",
+"csp.edu": "Concordia University-Saint Paul",
+"daemen.edu": "Daemen University",
+"dominican.edu": "Dominican University of California",
+"dordt.edu": "Dordt University",
+"eou.edu": "Eastern Oregon University",
+"elmhurst.edu": "Elmhurst University",
+"elon.edu": "Elon University",
+"fairmontstate.edu": "Fairmont State University",
+"fontbonne.edu": "Fontbonne University",
+"gcsu.edu": "Georgia College & State University",
+"graceland.edu": "Graceland University-Lamoni",
+"heidelberg.edu": "Heidelberg University",
+"hollins.edu": "Hollins University",
+"iona.edu": "Iona University",
+"jarvis.edu": "Jarvis Christian University",
+"kean.edu": "Kean University",
+"lco.edu": "Lac Courte Oreilles Ojibwe University",
+"lasell.edu": "Lasell University",
+"linfield.edu": "Linfield University",
+"loyola.edu": "Loyola University Maryland",
+"lynchburg.edu": "University of Lynchburg",
+"malone.edu": "Malone University",
+"manhattan.edu": "Manhattan University",
+"marist.edu": "Marist University",
+"mercy.edu": "Mercy University",
+"messiah.edu": "Messiah University",
+"msudenver.edu": "Metropolitan State University of Denver",
+"mga.edu": "Middle Georgia State University",
+"milligan.edu": "Milligan University",
+"molloy.edu": "Molloy University",
+"monroecollege.edu": "Monroe University",
+"moravian.edu": "Moravian University",
+"msj.edu": "Mount St. Joseph University",
+"muskingum.edu": "Muskingum University",
+"naz.edu": "Nazareth University",
+"otterbein.edu": "Otterbein University",
+"peace.edu": "William Peace University",
+"philander.edu": "Philander Smith University",
+"stockton.edu": "Stockton University",
+"rockford.edu": "Rockford University",
+"rockhurst.edu": "Rockhurst University",
+"rowan.edu": "Rowan University",
+"shorter.edu": "Shorter University",
+"simmons.edu": "Simmons University",
+"sou.edu": "Southern Oregon University",
+"arbor.edu": "Spring Arbor University",
+"stmartin.edu": "Saint Martin's University",
+"thomasmore.edu": "Thomas More University",
+"trinitydc.edu": "Trinity Washington University",
+"home.tusculum.edu": "Tusculum University",
+"unity.edu": "Unity Environmental University",
+"utica.edu": "Utica University",
+"waynesburg.edu": "Waynesburg University",
+"wileyc.edu": "Wiley University",
+"wmpenn.edu": "William Penn University"
+},
+"more": [
+[
+"Amridge University",
+"https://www.amridgeuniversity.edu/"
+],
+[
+"University of Alabama System Office",
+"https://www.uasystem.edu/"
+],
+[
+"South University-Tampa",
+"https://www.southuniversity.edu/"
+],
+[
+"Faulkner University",
+"https://www.faulkner.edu/"
+],
+[
+"Herzing University-Akron",
+"https://www.herzing.edu/"
+],
+[
+"Heritage Christian University",
+"https://www.hcu.edu/"
+],
+[
+"University of Mobile",
+"https://www.umobile.edu/"
+],
+[
+"University of Montevallo",
+"https://www.montevallo.edu/"
+],
+[
+"United States Sports University",
+"https://www.ussa.edu/"
+],
+[
+"Alaska Bible College",
+"https://www.akbible.edu/"
+],
+[
+"Charter College",
+"https://www.chartercollege.edu/"
+],
+[
+"Brookline College-Tucson",
+"https://www.brooklinecollege.edu/"
+],
+[
+"The School of Architecture",
+"https://www.tsoa.edu/"
+],
+[
+"Dine College",
+"https://www.dinecollege.edu/"
+],
+[
+"Pima Medical Institute-Tucson",
+"https://www.pmi.edu/"
+],
+[
+"Arizona Christian University",
+"https://www.arizonachristian.edu/"
+],
+[
+"Central Baptist College",
+"https://www.cbc.edu/"
+],
+[
+"Crowley's Ridge College",
+"https://www.crc.edu/"
+],
+[
+"Henderson State University",
+"https://www.hsu.edu/"
+],
+[
+"Ouachita Baptist University",
+"https://www.obu.edu/"
+],
+[
+"Williams Baptist University",
+"https://www.williamsbaptistuniversity.com/"
+],
+[
+"Southern Arkansas University Main Campus",
+"https://www.saumag.edu/"
+],
+[
+"Academy of Chinese Culture and Health Sciences",
+"https://www.acchs.edu/"
+],
+[
+"Berkeley School of Theology",
+"https://www.bst.edu/"
+],
+[
+"American Film Institute Conservatory",
+"https://www.afi.com/"
+],
+[
+"Art Center College of Design",
+"https://www.artcenter.edu/"
+],
+[
+"Bethesda University",
+"https://www.buc.edu/"
+],
+[
+"Bryan University",
+"https://www.bryanuniversity.edu/"
+],
+[
+"California Institute of Integral Studies",
+"https://www.ciis.edu/"
+],
+[
+"University of California College of the Law-San Francisco",
+"https://www.uclawsf.edu/"
+],
+[
+"Haven University",
+"https://www.haven.edu/"
+],
+[
+"California Western School of Law",
+"https://www.cwsl.edu/"
+],
+[
+"Casa Loma College-Los Angeles",
+"https://www.casalomacollege.edu/"
+],
+[
+"Charles R Drew University of Medicine and Science",
+"https://www.cdrewu.edu/"
+],
+[
+"Concordia University-Irvine",
+"https://www.cui.edu/"
+],
+[
+"Church Divinity School of the Pacific",
+"https://www.cdsp.edu/"
+],
+[
+"University of Silicon Valley",
+"https://www.usv.edu/"
+],
+[
+"Design Institute of San Diego",
+"https://www.disd.edu/"
+],
+[
+"DHARMA REALM BUDDHIST UNIVERSITY",
+"https://www.drbu.edu/"
+],
+[
+"Dominican School of Philosophy & Theology",
+"https://www.dspt.edu/"
+],
+[
+"Emperor's College of Traditional Oriental Medicine",
+"https://www.emperors.edu/"
+],
+[
+"FIDM-Fashion Institute of Design & Merchandising",
+"https://www.fidm.edu/"
+],
+[
+"Five Branches University",
+"https://www.fivebranches.edu/"
+],
+[
+"Franciscan School of Theology",
+"https://www.fst.edu/"
+],
+[
+"Glendale Career College",
+"https://www.success.edu/"
+],
+[
+"Graduate Theological Union",
+"https://www.gtu.edu/"
+],
+[
+"Pacifica Graduate Institute",
+"https://www.pacifica.edu/"
+],
+[
+"Humphreys University-Stockton and Modesto Campuses",
+"https://www.humphreys.edu/"
+],
+[
+"Interior Designers Institute",
+"https://www.idi.edu/"
+],
+[
+"American Jewish University",
+"https://www.aju.edu/"
+],
+[
+"Life Pacific University",
+"https://www.lifepacific.edu/"
+],
+[
+"Laguna College of Art and Design",
+"https://www.lcad.edu/"
+],
+[
+"Latin American Bible Institute",
+"https://www.labi.edu/"
+],
+[
+"Life Chiropractic College West",
+"https://www.lifewest.edu/"
+],
+[
+"Southern California Seminary",
+"https://www.socalsem.edu/"
+],
+[
+"Southern California University of Health Sciences",
+"https://www.scuhs.edu/"
+],
+[
+"The Master's University and Seminary",
+"https://www.masters.edu/"
+],
+[
+"Menlo College",
+"https://www.menlo.edu/"
+],
+[
+"Musicians Institute",
+"https://www.mi.edu/"
+],
+[
+"Newschool of Architecture and Design",
+"https://www.newschoolarch.edu/"
+],
+[
+"North Orange County Community College District",
+"https://www.nocccd.edu/"
+],
+[
+"San Francisco Bay University",
+"https://www.sfbu.edu/"
+],
+[
+"Notre Dame de Namur University",
+"https://www.ndnu.edu/"
+],
+[
+"Otis College of Art and Design",
+"https://www.otis.edu/"
+],
+[
+"Hope International University",
+"https://www.hiu.edu/"
+],
+[
+"Palo Alto University",
+"https://www.paloaltou.edu/"
+],
+[
+"Pacific Oaks College",
+"https://www.pacificoaks.edu/"
+],
+[
+"Pacific School of Religion",
+"https://www.psr.edu/"
+],
+[
+"Pacific States University",
+"https://www.psuca.edu/"
+],
+[
+"Point Loma Nazarene University",
+"https://www.pointloma.edu/"
+],
+[
+"RAND School of Public Policy",
+"https://www.pardeerand.edu/"
+],
+[
+"Dongguk University Los Angeles",
+"https://www.dula.edu/"
+],
+[
+"Samuel Merritt University",
+"https://www.samuelmerritt.edu/"
+],
+[
+"San Diego Community College District-District Office",
+"https://www.sdccd.edu/"
+],
+[
+"San Francisco Conservatory of Music",
+"https://www.sfcm.edu/"
+],
+[
+"San Joaquin College of Law",
+"https://www.sjcl.edu/"
+],
+[
+"William Jessup University",
+"https://www.jessup.edu/"
+],
+[
+"Saybrook University",
+"https://www.saybrook.edu/"
+],
+[
+"Scripps College",
+"https://www.scrippscollege.edu/"
+],
+[
+"Shasta Bible College and Graduate School",
+"https://www.shasta.edu/"
+],
+[
+"Trinity Law School",
+"https://www.tiu.edu/"
+],
+[
+"Simpson University",
+"https://www.simpsonu.edu/"
+],
+[
+"South Baylo University",
+"https://www.southbaylo.edu/"
+],
+[
+"Vanguard University of Southern California",
+"https://www.vanguard.edu/"
+],
+[
+"Starr King School for the Ministry",
+"https://www.sksm.edu/"
+],
+[
+"Marshall B Ketchum University",
+"https://www.ketchum.edu/"
+],
+[
+"Southern California Institute of Architecture",
+"https://www.sciarc.edu/"
+],
+[
+"Southwestern Law School",
+"https://www.swlaw.edu/"
+],
+[
+"Thomas Aquinas College",
+"https://www.thomasaquinas.edu/"
+],
+[
+"Epic Bible College & Graduate School",
+"https://www.epic.edu/"
+],
+[
+"The Colleges of Law at Ventura",
+"https://www.collegesoflaw.edu/"
+],
+[
+"Westminster Theological Seminary in California",
+"https://www.wscal.edu/"
+],
+[
+"The Wright Institute",
+"https://www.wi.edu/"
+],
+[
+"Thomas Jefferson School of Law",
+"https://www.tjsl.edu/"
+],
+[
+"Yeshiva Ohr Elchonon Chabad West Coast Talmudical Seminary",
+"https://www.yoec.edu/"
+],
+[
+"Adams State University",
+"https://www.adams.edu/"
+],
+[
+"Concorde Career College-Aurora",
+"https://www.concorde.edu/"
+],
+[
+"Colorado Mountain College",
+"https://www.coloradomtn.edu/"
+],
+[
+"Denver Seminary",
+"https://www.denverseminary.edu/"
+],
+[
+"Iliff School of Theology",
+"https://www.iliff.edu/"
+],
+[
+"Naropa University",
+"https://www.naropa.edu/"
+],
+[
+"Nazarene Bible College",
+"https://www.nbc.edu/"
+],
+[
+"Pikes Peak State College",
+"https://www.pikespeak.edu/"
+],
+[
+"Rocky Mountain College of Art and Design",
+"https://www.rmcad.edu/"
+],
+[
+"University of Colorado System Office",
+"https://www.cu.edu/"
+],
+[
+"Albertus Magnus College",
+"https://www.albertus.edu/"
+],
+[
+"Bais Binyomin Academy",
+"https://www.baisbinyominacademy.com/"
+],
+[
+"Charter Oak State College",
+"https://www.charteroak.edu/"
+],
+[
+"Goodwin University",
+"https://www.goodwin.edu/"
+],
+[
+"Hartford International University for Religion and Peace",
+"https://www.hartfordinternational.edu/"
+],
+[
+"Holy Apostles College and Seminary",
+"https://www.holyapostles.edu/"
+],
+[
+"Mitchell College",
+"https://www.mitchell.edu/"
+],
+[
+"Paier College",
+"https://www.paier.edu/"
+],
+[
+"Post University",
+"https://www.post.edu/"
+],
+[
+"Quinnipiac University",
+"https://www.qu.edu/"
+],
+[
+"University of Saint Joseph",
+"https://www.usj.edu/"
+],
+[
+"Pontifical Faculty of the Immaculate Conception at the Dominican House of Studies",
+"https://www.dhs.edu/"
+],
+[
+"Wesley Theological Seminary",
+"https://www.wesleyseminary.edu/"
+],
+[
+"Baptist University of Florida",
+"https://www.buf.edu/"
+],
+[
+"Albizu University-Miami",
+"https://www.albizu.edu/"
+],
+[
+"College of Central Florida",
+"https://www.cf.edu/"
+],
+[
+"Chipola College",
+"https://www.chipola.edu/"
+],
+[
+"Flagler College",
+"https://www.flagler.edu/"
+],
+[
+"Florida College",
+"https://www.floridacollege.edu/"
+],
+[
+"AdventHealth University",
+"https://www.ahu.edu/"
+],
+[
+"The College of the Florida Keys",
+"https://www.cfk.edu/"
+],
+[
+"Hobe Sound Bible College",
+"https://www.hsbc.edu/"
+],
+[
+"Florida Gateway College",
+"https://www.fgc.edu/"
+],
+[
+"Lake-Sumter State College",
+"https://www.lssc.edu/"
+],
+[
+"Luther Rice College & Seminary",
+"https://www.lutherrice.edu/"
+],
+[
+"State College of Florida-Manatee-Sarasota",
+"https://www.scf.edu/"
+],
+[
+"North Florida College",
+"https://www.nfc.edu/"
+],
+[
+"Palm Beach Atlantic University",
+"https://www.pba.edu/"
+],
+[
+"Saint Vincent de Paul Regional Seminary",
+"https://www.svdp.edu/"
+],
+[
+"Ringling College of Art and Design",
+"https://www.ringling.edu/"
+],
+[
+"Santa Fe College",
+"https://www.sfcollege.edu/"
+],
+[
+"Seminole State College of Florida",
+"https://www.seminolestate.edu/"
+],
+[
+"St. John Vianney College Seminary",
+"https://www.sjvcs.edu/"
+],
+[
+"Southeastern University",
+"https://www.seu.edu/"
+],
+[
+"Talmudic College of Florida",
+"https://www.talmudicu.edu/"
+],
+[
+"Trinity Baptist College",
+"https://www.tbc.edu/"
+],
+[
+"Trinity College of Florida",
+"https://www.trinitycollege.edu/"
+],
+[
+"Warner University",
+"https://www.warner.edu/"
+],
+[
+"Webber International University",
+"https://www.webber.edu/"
+],
+[
+"Rasmussen University-Kansas",
+"https://www.rasmussen.edu/"
+],
+[
+"Point University",
+"https://www.point.edu/"
+],
+[
+"Atlanta Metropolitan State College",
+"https://www.atlm.edu/"
+],
+[
+"Atlanta's John Marshall Law School",
+"https://www.johnmarshall.edu/"
+],
+[
+"Beulah Heights University",
+"https://www.beulah.edu/"
+],
+[
+"Brewton-Parker College",
+"https://www.bpc.edu/"
+],
+[
+"College of Coastal Georgia",
+"https://www.ccga.edu/"
+],
+[
+"Columbia Theological Seminary",
+"https://www.ctsnet.edu/"
+],
+[
+"East Georgia State College",
+"https://www.ega.edu/"
+],
+[
+"Emmanuel University",
+"https://www.ec.edu/"
+],
+[
+"Gordon State College",
+"https://www.gordonstate.edu/"
+],
+[
+"Life University",
+"https://www.life.edu/"
+],
+[
+"Piedmont University",
+"https://www.piedmont.edu/"
+],
+[
+"Reinhardt University",
+"https://www.reinhardt.edu/"
+],
+[
+"Thomas University",
+"https://www.thomasu.edu/"
+],
+[
+"Toccoa Falls College",
+"https://www.tfc.edu/"
+],
+[
+"Truett McConnell University",
+"https://www.truett.edu/"
+],
+[
+"Wesleyan College",
+"https://www.wesleyancollege.edu/"
+],
+[
+"Boise Bible College",
+"https://www.boisebible.edu/"
+],
+[
+"The College of Idaho",
+"https://www.collegeofidaho.edu/"
+],
+[
+"Northwest Nazarene University",
+"https://www.nnu.edu/"
+],
+[
+"Adler University",
+"https://www.adler.edu/"
+],
+[
+"American Islamic College",
+"https://www.aicusa.edu/"
+],
+[
+"Bethany Theological Seminary",
+"https://www.bethanyseminary.edu/"
+],
+[
+"Blackburn College",
+"https://www.blackburn.edu/"
+],
+[
+"Blessing Rieman College of Nursing and Health Sciences",
+"https://www.brcn.edu/"
+],
+[
+"Catholic Theological Union at Chicago",
+"https://www.ctu.edu/"
+],
+[
+"The Chicago School at Dallas",
+"https://www.thechicagoschool.edu/"
+],
+[
+"Chicago Theological Seminary",
+"https://www.ctschicago.edu/"
+],
+[
+"Concordia University-Chicago",
+"https://www.cuchicago.edu/"
+],
+[
+"East-West University",
+"https://www.eastwest.edu/"
+],
+[
+"Eureka College",
+"https://www.eureka.edu/"
+],
+[
+"Garrett-Evangelical Theological Seminary",
+"https://www.garrett.edu/"
+],
+[
+"Hebrew Theological College",
+"https://www.htc.edu/"
+],
+[
+"Rosalind Franklin University of Medicine and Science",
+"https://www.rosalindfranklin.edu/"
+],
+[
+"Benedictine University",
+"https://www.ben.edu/"
+],
+[
+"Illinois College of Optometry",
+"https://www.ico.edu/"
+],
+[
+"Illinois College",
+"https://www.ic.edu/"
+],
+[
+"Institute for Clinical Social Work",
+"https://www.icsw.edu/"
+],
+[
+"Judson University",
+"https://www.judsonu.edu/"
+],
+[
+"Lake Forest Graduate School of Management",
+"https://www.lfgsm.edu/"
+],
+[
+"Lakeview College of Nursing",
+"https://www.lcn.edu/"
+],
+[
+"Lutheran School of Theology at Chicago",
+"https://www.lstc.edu/"
+],
+[
+"Trinity College of Nursing & Health Sciences",
+"https://www.trinitycollegeqc.edu/"
+],
+[
+"McCormick Theological Seminary",
+"https://www.mccormick.edu/"
+],
+[
+"McKendree University",
+"https://www.mckendree.edu/"
+],
+[
+"Meadville Theological School of Lombard College",
+"https://www.meadville.edu/"
+],
+[
+"Methodist College",
+"https://www.methodistcol.edu/"
+],
+[
+"Moody Bible Institute",
+"https://www.moody.edu/"
+],
+[
+"National University of Health Sciences",
+"https://www.nuhs.edu/"
+],
+[
+"North Park University",
+"https://www.northpark.edu/"
+],
+[
+"Northern Baptist Theological Seminary",
+"https://www.seminary.edu/"
+],
+[
+"Northeastern Illinois University",
+"https://www.neiu.edu/"
+],
+[
+"Principia College",
+"https://www.principiacollege.edu/"
+],
+[
+"Rush University",
+"https://www.rushu.rush.edu/"
+],
+[
+"Saint Francis Medical Center College of Nursing",
+"https://www.sfmccon.edu/"
+],
+[
+"St. John's College-Department of Nursing",
+"https://www.hshs.org/"
+],
+[
+"St. Augustine College",
+"https://www.staugustine.edu/"
+],
+[
+"University of Saint Mary of the Lake",
+"https://www.usml.edu/"
+],
+[
+"Spertus College",
+"https://www.spertus.edu/"
+],
+[
+"Saint Anthony College of Nursing",
+"https://www.sacn.edu/"
+],
+[
+"Southern Illinois University-System Office",
+"https://www.siusystem.edu/"
+],
+[
+"Telshe Yeshiva-Chicago",
+"https://www.telsheyeshivachicago.com/"
+],
+[
+"Trinity Christian College",
+"https://www.trnty.edu/"
+],
+[
+"University of Illinois System Offices",
+"https://www.uillinois.edu/"
+],
+[
+"VanderCook College of Music",
+"https://www.vandercook.edu/"
+],
+[
+"Calumet College of Saint Joseph",
+"https://www.ccsj.edu/"
+],
+[
+"Concordia Theological Seminary",
+"https://www.ctsfw.edu/"
+],
+[
+"Franklin College",
+"https://www.franklincollege.edu/"
+],
+[
+"Holy Cross College",
+"https://www.hcc-nd.edu/"
+],
+[
+"Manchester University",
+"https://www.manchester.edu/"
+],
+[
+"Marian University",
+"https://www.marian.edu/"
+],
+[
+"Martin University",
+"https://www.martin.edu/"
+],
+[
+"Anabaptist Mennonite Biblical Seminary",
+"https://www.ambs.edu/"
+],
+[
+"Mid-America College of Funeral Service",
+"https://www.mid-america.edu/"
+],
+[
+"Oakland City University",
+"https://www.oak.edu/"
+],
+[
+"University of Saint Francis-Fort Wayne",
+"https://www.sf.edu/"
+],
+[
+"Saint Mary-of-the-Woods College",
+"https://www.smwc.edu/"
+],
+[
+"Saint Meinrad School of Theology",
+"https://www.saintmeinrad.edu/"
+],
+[
+"Vincennes University",
+"https://www.vinu.edu/"
+],
+[
+"Briar Cliff University",
+"https://www.briarcliff.edu/"
+],
+[
+"Divine Word College",
+"https://www.dwci.edu/"
+],
+[
+"Emmaus Bible College",
+"https://www.emmaus.edu/"
+],
+[
+"Faith Baptist Bible College and Theological Seminary",
+"https://www.faith.edu/"
+],
+[
+"Orion Technical College",
+"https://www.orion.edu/"
+],
+[
+"Maharishi International University",
+"https://www.miu.edu/"
+],
+[
+"Mercy College of Health Sciences",
+"https://www.mchs.edu/"
+],
+[
+"Morningside University",
+"https://www.morningside.edu/"
+],
+[
+"Mount Mercy University",
+"https://www.mtmercy.edu/"
+],
+[
+"Palmer College of Chiropractic",
+"https://www.palmer.edu/"
+],
+[
+"St Luke's College",
+"https://www.stlukescollege.edu/"
+],
+[
+"Waldorf University",
+"https://www.waldorf.edu/"
+],
+[
+"Wartburg Theological Seminary",
+"https://www.wartburgseminary.edu/"
+],
+[
+"Central Christian College of Kansas",
+"https://www.centralchristian.edu/"
+],
+[
+"Donnelly College",
+"https://www.donnelly.edu/"
+],
+[
+"Barclay College",
+"https://www.barclaycollege.edu/"
+],
+[
+"Kansas Christian College",
+"https://www.kansaschristian.edu/"
+],
+[
+"Newman University",
+"https://www.newmanu.edu/"
+],
+[
+"Manhattan Christian College",
+"https://www.mccks.edu/"
+],
+[
+"MidAmerica Nazarene University",
+"https://www.mnu.edu/"
+],
+[
+"Ottawa University-Ottawa",
+"https://www.ottawa.edu/"
+],
+[
+"University of Saint Mary",
+"https://www.stmary.edu/"
+],
+[
+"Sterling College",
+"https://www.sterling.edu/"
+],
+[
+"Alice Lloyd College",
+"https://www.alc.edu/"
+],
+[
+"Asbury University",
+"https://www.asbury.edu/"
+],
+[
+"Asbury Theological Seminary",
+"https://www.asburyseminary.edu/"
+],
+[
+"Bellarmine University",
+"https://www.bellarmine.edu/"
+],
+[
+"Clear Creek Baptist Bible College",
+"https://www.ccbbc.edu/"
+],
+[
+"University of the Cumberlands",
+"https://www.ucumberlands.edu/"
+],
+[
+"Frontier Nursing University",
+"https://www.frontier.edu/"
+],
+[
+"Georgetown College",
+"https://www.georgetowncollege.edu/"
+],
+[
+"American National University",
+"https://www.an.edu/"
+],
+[
+"Kentucky Mountain Bible College",
+"https://www.kmbc.edu/"
+],
+[
+"Kentucky Wesleyan College",
+"https://www.kwc.edu/"
+],
+[
+"Kentucky Christian University",
+"https://www.kcu.edu/"
+],
+[
+"Lexington Theological Seminary",
+"https://www.lextheo.edu/"
+],
+[
+"Lindsey Wilson College",
+"https://www.lindsey.edu/"
+],
+[
+"Louisville Presbyterian Theological Seminary",
+"https://www.lpts.edu/"
+],
+[
+"Midway University",
+"https://www.midway.edu/"
+],
+[
+"The Southern Baptist Theological Seminary",
+"https://www.sbts.edu/"
+],
+[
+"Spalding University",
+"https://www.spalding.edu/"
+],
+[
+"Union Commonwealth University",
+"https://www.unionky.edu/"
+],
+[
+"Louisiana State University Health Sciences Center-New Orleans",
+"https://www.lsuhsc.edu/"
+],
+[
+"Louisiana Christian University",
+"https://www.lcuniversity.edu/"
+],
+[
+"New Orleans Baptist Theological Seminary",
+"https://www.nobts.edu/"
+],
+[
+"Franciscan Missionaries of Our Lady University",
+"https://www.franu.edu/"
+],
+[
+"Saint Joseph Seminary College",
+"https://www.sjasc.edu/"
+],
+[
+"Southern University-Board and System",
+"https://www.sus.edu/"
+],
+[
+"Beal University",
+"https://www.beal.edu/"
+],
+[
+"Maine College of Health Professions",
+"https://www.mchp.edu/"
+],
+[
+"University of Maine at Augusta",
+"https://www.uma.edu/"
+],
+[
+"Maine Maritime Academy",
+"https://www.mainemaritime.edu/"
+],
+[
+"University of Maine at Presque Isle",
+"https://www.umpi.edu/"
+],
+[
+"Maine College of Art & Design",
+"https://www.meca.edu/"
+],
+[
+"Washington Adventist University",
+"https://www.wau.edu/"
+],
+[
+"University of Maryland Global Campus",
+"https://www.umgc.edu/"
+],
+[
+"Ner Israel Rabbinical College",
+"https://www.nirc.edu/"
+],
+[
+"Notre Dame of Maryland University",
+"https://www.ndm.edu/"
+],
+[
+"St. John's College",
+"https://www.sjc.edu/"
+],
+[
+"Maryland University of Integrative Health",
+"https://www.muih.edu/"
+],
+[
+"University System of Maryland",
+"https://www.usmd.edu/"
+],
+[
+"Hult International Business School",
+"https://www.hult.edu/"
+],
+[
+"Anna Maria College",
+"https://www.annamaria.edu/"
+],
+[
+"Boston Baptist College",
+"https://www.boston.edu/"
+],
+[
+"Boston Architectural College",
+"https://www.the-bac.edu/"
+],
+[
+"Cambridge College",
+"https://www.cambridgecollege.edu/"
+],
+[
+"Laboure College of Healthcare",
+"https://www.laboure.edu/"
+],
+[
+"Conway School of Landscape Design",
+"https://www.csld.edu/"
+],
+[
+"Dean College",
+"https://www.dean.edu/"
+],
+[
+"Eastern Nazarene College",
+"https://www.enc.edu/"
+],
+[
+"Fisher College",
+"https://www.fisher.edu/"
+],
+[
+"Fitchburg State University",
+"https://www.fitchburgstate.edu/"
+],
+[
+"Framingham State University",
+"https://www.framingham.edu/"
+],
+[
+"Benjamin Franklin Cummings Institute of Technology",
+"https://www.bfit.edu/"
+],
+[
+"Gordon College",
+"https://www.gordon.edu/"
+],
+[
+"Gordon-Conwell Theological Seminary",
+"https://www.gordonconwell.edu/"
+],
+[
+"Hebrew College",
+"https://www.hebrewcollege.edu/"
+],
+[
+"Hellenic College-Holy Cross Greek Orthodox School of Theology",
+"https://www.hchc.edu/"
+],
+[
+"Longy School of Music of Bard College",
+"https://www.longy.edu/"
+],
+[
+"MCPHS University",
+"https://www.mcphs.edu/"
+],
+[
+"University of Massachusetts-Central Office",
+"https://www.massachusetts.edu/"
+],
+[
+"Massachusetts College of Art and Design",
+"https://www.massart.edu/"
+],
+[
+"Massachusetts Maritime Academy",
+"https://www.maritime.edu/"
+],
+[
+"University of Massachusetts Chan Medical School",
+"https://www.umassmed.edu/"
+],
+[
+"William James College",
+"https://www.williamjames.edu/"
+],
+[
+"MGH Institute of Health Professions",
+"https://www.mghihp.edu/"
+],
+[
+"Montserrat College of Art",
+"https://www.montserrat.edu/"
+],
+[
+"The New England Conservatory of Music",
+"https://www.necmusic.edu/"
+],
+[
+"New England College of Optometry",
+"https://www.neco.edu/"
+],
+[
+"New England Law-Boston",
+"https://www.nesl.edu/"
+],
+[
+"Nichols College",
+"https://www.nichols.edu/"
+],
+[
+"Massachusetts College of Liberal Arts",
+"https://www.mcla.edu/"
+],
+[
+"Pope St John XXIII National Seminary",
+"https://www.psjs.edu/"
+],
+[
+"Regis College",
+"https://www.regiscollege.edu/"
+],
+[
+"Saint John's Seminary",
+"https://www.sjs.edu/"
+],
+[
+"Salem State University",
+"https://www.salemstate.edu/"
+],
+[
+"Springfield College",
+"https://www.springfield.edu/"
+],
+[
+"Westfield State University",
+"https://www.westfield.ma.edu/"
+],
+[
+"Worcester State University",
+"https://www.worcester.edu/"
+],
+[
+"Calvin Theological Seminary",
+"https://www.calvinseminary.edu/"
+],
+[
+"Michigan School of Psychology",
+"https://www.msp.edu/"
+],
+[
+"Cleary University",
+"https://www.cleary.edu/"
+],
+[
+"Concordia University Ann Arbor",
+"https://www.cuaa.edu/"
+],
+[
+"Cranbrook Academy of Art",
+"https://www.cranbrookart.edu/"
+],
+[
+"College for Creative Studies",
+"https://www.ccsdetroit.edu/"
+],
+[
+"Grace Christian University",
+"https://www.gracechristian.edu/"
+],
+[
+"Cornerstone University",
+"https://www.cornerstone.edu/"
+],
+[
+"Great Lakes Christian College",
+"https://www.glcc.edu/"
+],
+[
+"Madonna University",
+"https://www.madonna.edu/"
+],
+[
+"Rochester University",
+"https://www.rcu.edu/"
+],
+[
+"Kuyper College",
+"https://www.kuyper.edu/"
+],
+[
+"Sacred Heart Major Seminary",
+"https://www.shms.edu/"
+],
+[
+"Siena Heights University",
+"https://www.sienaheights.edu/"
+],
+[
+"Thomas M Cooley Law School",
+"https://www.cooley.edu/"
+],
+[
+"Western Theological Seminary",
+"https://www.westernsem.edu/"
+],
+[
+"Academy College",
+"https://www.academycollege.edu/"
+],
+[
+"Bethany Lutheran College",
+"https://www.blc.edu/"
+],
+[
+"Martin Luther College",
+"https://www.mlc-wels.edu/"
+],
+[
+"Hazelden Betty Ford Graduate School",
+"https://www.hazeldenbettyford.org/"
+],
+[
+"North Central University",
+"https://www.northcentral.edu/"
+],
+[
+"University of Northwestern-St Paul",
+"https://www.unwsp.edu/"
+],
+[
+"Northwestern Health Sciences University",
+"https://www.nwhealth.edu/"
+],
+[
+"Oak Hills Christian College",
+"https://www.oakhills.edu/"
+],
+[
+"Crown College",
+"https://www.crown.edu/"
+],
+[
+"United Theological Seminary of the Twin Cities",
+"https://www.unitedseminary.edu/"
+],
+[
+"Dunwoody College of Technology",
+"https://www.dunwoody.edu/"
+],
+[
+"Mitchell Hamline School of Law",
+"https://www.mitchellhamline.edu/"
+],
+[
+"Blue Mountain Christian University",
+"https://www.bmc.edu/"
+],
+[
+"Board of Trustees-Mississippi State Institutions of Higher Learning",
+"https://www.mississippi.edu/"
+],
+[
+"Southeastern Baptist College",
+"https://www.southeasternbaptist.edu/"
+],
+[
+"Wesley Biblical Seminary",
+"https://www.wbs.edu/"
+],
+[
+"William Carey University",
+"https://www.wmcarey.edu/"
+],
+[
+"Aquinas Institute of Theology",
+"https://www.ai.edu/"
+],
+[
+"Mission University",
+"https://www.mission.edu/"
+],
+[
+"Cox College",
+"https://www.coxcollege.edu/"
+],
+[
+"Calvary University",
+"https://www.calvary.edu/"
+],
+[
+"Central Christian College of the Bible",
+"https://www.cccb.edu/"
+],
+[
+"Central Methodist University-College of Liberal Arts and Sciences",
+"https://www.centralmethodist.edu/"
+],
+[
+"Cleveland University-Kansas City",
+"https://www.cleveland.edu/"
+],
+[
+"Conception Seminary College",
+"https://www.conception.edu/"
+],
+[
+"Concordia Seminary",
+"https://www.csl.edu/"
+],
+[
+"Cottey College",
+"https://www.cottey.edu/"
+],
+[
+"Covenant Theological Seminary",
+"https://www.covenantseminary.edu/"
+],
+[
+"Culver-Stockton College",
+"https://www.culver.edu/"
+],
+[
+"Eden Theological Seminary",
+"https://www.eden.edu/"
+],
+[
+"Evangel University",
+"https://www.evangel.edu/"
+],
+[
+"Hannibal-LaGrange University",
+"https://www.hlg.edu/"
+],
+[
+"Barnes-Jewish College Goldfarb School of Nursing",
+"https://www.barnesjewishcollege.edu/"
+],
+[
+"Kansas City Art Institute",
+"https://www.kcai.edu/"
+],
+[
+"Kenrick Glennon Seminary",
+"https://www.kenrick.edu/"
+],
+[
+"A T Still University of Health Sciences",
+"https://www.atsu.edu/"
+],
+[
+"Logan University",
+"https://www.logan.edu/"
+],
+[
+"Midwestern Baptist Theological Seminary",
+"https://www.mbts.edu/"
+],
+[
+"Missouri Baptist University",
+"https://www.mobap.edu/"
+],
+[
+"Missouri Southern State University",
+"https://www.mssu.edu/"
+],
+[
+"Missouri Valley College",
+"https://www.moval.edu/"
+],
+[
+"Missouri Western State University",
+"https://www.missouriwestern.edu/"
+],
+[
+"University of Missouri-System Office",
+"https://www.umsystem.edu/"
+],
+[
+"Nazarene Theological Seminary",
+"https://www.nts.edu/"
+],
+[
+"Ozark Christian College",
+"https://www.occ.edu/"
+],
+[
+"College of the Ozarks",
+"https://www.cofo.edu/"
+],
+[
+"Stevens-The Institute of Business & Arts",
+"https://www.siba.edu/"
+],
+[
+"Ranken Technical College",
+"https://www.ranken.edu/"
+],
+[
+"Research College of Nursing",
+"https://www.researchcollege.edu/"
+],
+[
+"University of Health Sciences and Pharmacy in St. Louis",
+"https://www.uhsp.edu/"
+],
+[
+"Saint Louis Community College",
+"https://www.stlcc.edu/"
+],
+[
+"Saint Paul School of Theology",
+"https://www.spst.edu/"
+],
+[
+"Westminster College",
+"https://www.wcmo.edu/"
+],
+[
+"University of Providence",
+"https://www.uprovidence.edu/"
+],
+[
+"Clarkson College",
+"https://www.clarksoncollege.edu/"
+],
+[
+"Bryan College of Health Sciences",
+"https://www.bryanhealthcollege.edu/"
+],
+[
+"Concordia University-Nebraska",
+"https://www.cune.edu/"
+],
+[
+"CHI Health School of Radiologic Technology",
+"https://www.chihealth.com/"
+],
+[
+"Nebraska Methodist College of Nursing & Allied Health",
+"https://www.methodistcollege.edu/"
+],
+[
+"Midland University",
+"https://www.midlandu.edu/"
+],
+[
+"University of Nebraska Medical Center",
+"https://www.unmc.edu/"
+],
+[
+"Summit Christian College",
+"https://www.summitcc.edu/"
+],
+[
+"College of Saint Mary",
+"https://www.csm.edu/"
+],
+[
+"Union Adventist University",
+"https://www.uau.edu/"
+],
+[
+"University of Nebraska-Central Administration System Office",
+"https://www.nebraska.edu/"
+],
+[
+"Wayne State College",
+"https://www.wsc.edu/"
+],
+[
+"York University",
+"https://www.york.edu/"
+],
+[
+"Las Vegas College",
+"https://www.lvcollege.edu/"
+],
+[
+"Colby-Sawyer College",
+"https://www.colby-sawyer.edu/"
+],
+[
+"New England College",
+"https://www.nec.edu/"
+],
+[
+"Rivier University",
+"https://www.rivier.edu/"
+],
+[
+"Thomas More College of Liberal Arts",
+"https://www.thomasmorecollege.edu/"
+],
+[
+"University System of New Hampshire System Office",
+"https://www.usnh.edu/"
+],
+[
+"Eastwick College-Ramsey",
+"https://www.eastwickcollege.edu/"
+],
+[
+"Beth Medrash Govoha",
+"https://www.bmg.edu/"
+],
+[
+"Centenary University",
+"https://www.centenaryuniversity.edu/"
+],
+[
+"Felician University",
+"https://www.felician.edu/"
+],
+[
+"New Brunswick Theological Seminary",
+"https://www.nbts.edu/"
+],
+[
+"Princeton Theological Seminary",
+"https://www.ptsem.edu/"
+],
+[
+"Rabbinical College of America",
+"https://www.rca.edu/"
+],
+[
+"Saint Peter's University",
+"https://www.saintpeters.edu/"
+],
+[
+"Saint Elizabeth University",
+"https://www.steu.edu/"
+],
+[
+"Talmudical Academy-New Jersey",
+"https://www.talmudicalacademynj.com/"
+],
+[
+"Navajo Technical University",
+"https://www.navajotech.edu/"
+],
+[
+"Institute of American Indian and Alaska Native Culture and Arts Development",
+"https://www.iaia.edu/"
+],
+[
+"Northern New Mexico College",
+"https://www.nnmc.edu/"
+],
+[
+"University of the Southwest",
+"https://www.usw.edu/"
+],
+[
+"Vaughn College of Aeronautics and Technology",
+"https://www.vaughn.edu/"
+],
+[
+"Bryant & Stratton College-Parma",
+"https://www.bryantstratton.edu/"
+],
+[
+"Albany College of Pharmacy and Health Sciences",
+"https://www.acphs.edu/"
+],
+[
+"Albany Law School",
+"https://www.albanylaw.edu/"
+],
+[
+"Albany Medical College",
+"https://www.amc.edu/"
+],
+[
+"American Musical and Dramatic Academy",
+"https://www.amda.edu/"
+],
+[
+"Associated Beth Rivkah Schools",
+"https://www.bethrivkah.edu/"
+],
+[
+"Bank Street College of Education",
+"https://www.bankstreet.edu/"
+],
+[
+"Beth Hamedrash Shaarei Yosher Institute",
+"https://www.bhsy.edu/"
+],
+[
+"Mount Sinai Phillips School of Nursing",
+"https://www.pson.edu/"
+],
+[
+"Boricua College",
+"https://www.boricuacollege.edu/"
+],
+[
+"Brooklyn Law School",
+"https://www.brooklaw.edu/"
+],
+[
+"Central Yeshiva Tomchei Tmimim Lubavitz",
+"https://www.cyttl.edu/"
+],
+[
+"Colgate Rochester Crozer Divinity School",
+"https://www.crcds.edu/"
+],
+[
+"Metropolitan College of New York",
+"https://www.mcny.edu/"
+],
+[
+"Culinary Institute of America",
+"https://www.ciachef.edu/"
+],
+[
+"D'Youville  University",
+"https://www.dyu.edu/"
+],
+[
+"Yeshiva of Far Rockaway Derech Ayson Rabbinical Seminary",
+"https://www.yofr.org/"
+],
+[
+"Dominican University New York",
+"https://www.duny.edu/"
+],
+[
+"Elmira College",
+"https://www.elmira.edu/"
+],
+[
+"Fashion Institute of Technology",
+"https://www.fitnyc.edu/"
+],
+[
+"Five Towns College",
+"https://www.ftc.edu/"
+],
+[
+"Helene Fuld College of Nursing",
+"https://www.helenefuld.edu/"
+],
+[
+"Hilbert College",
+"https://www.hilbert.edu/"
+],
+[
+"Houghton University",
+"https://www.houghton.edu/"
+],
+[
+"Jamestown Business College",
+"https://www.jbc.edu/"
+],
+[
+"The Juilliard School",
+"https://www.juilliard.edu/"
+],
+[
+"Kehilath Yakov Rabbinical Seminary",
+"https://www.kehilathyakov.com/"
+],
+[
+"Keuka College",
+"https://www.keuka.edu/"
+],
+[
+"LIM College",
+"https://www.limcollege.edu/"
+],
+[
+"Machzikei Hadath Rabbinical College",
+"https://www.mhrc.edu/"
+],
+[
+"Manhattan School of Music",
+"https://www.msmnyc.edu/"
+],
+[
+"Manhattanville University",
+"https://www.mville.edu/"
+],
+[
+"Maria College of Albany",
+"https://www.mariacollege.edu/"
+],
+[
+"Rabbinical College Telshe",
+"https://www.independentrabbinicalcolleges.org/"
+],
+[
+"Mesivta of Eastern Parkway-Yeshiva Zichron Meilech",
+"https://www.mesivtaofeasternparkway.com/"
+],
+[
+"Mesivtha Tifereth Jerusalem of America",
+"https://www.mtj.edu/"
+],
+[
+"Mirrer Yeshiva Cent Institute",
+"https://www.mirreryeshiva.com/"
+],
+[
+"The New School",
+"https://www.newschool.edu/"
+],
+[
+"Northeast College of Health Sciences",
+"https://www.northeastcollege.edu/"
+],
+[
+"New York Law School",
+"https://www.nyls.edu/"
+],
+[
+"New York Theological Seminary",
+"https://www.nyts.edu/"
+],
+[
+"New York College of Podiatric Medicine",
+"https://www.nycpm.edu/"
+],
+[
+"New York School of Interior Design",
+"https://www.nysid.edu/"
+],
+[
+"Ohr Hameir Theological Seminary",
+"https://www.ohrhameir.com/"
+],
+[
+"Paul Smiths College of Arts and Science",
+"https://www.paulsmiths.edu/"
+],
+[
+"Plaza College",
+"https://www.plazacollege.edu/"
+],
+[
+"Rabbinical Academy Mesivta Rabbi Chaim Berlin",
+"https://www.rabbinicalacademyrabbichaimberlin.com/"
+],
+[
+"Rabbinical College Bobover Yeshiva Bnei Zion",
+"https://www.rabbinicalcollegeboboveryeshiva.edu/"
+],
+[
+"Rabbinical College Beth Shraga",
+"https://www.rabbinicalcollegebethshraga.com/"
+],
+[
+"Rabbinical Seminary Mkor Chaim",
+"https://www.mkorchaim.org/"
+],
+[
+"Rabbinical College of Long Island",
+"https://www.rabbinicalcollegelongisland.com/"
+],
+[
+"Rabbinical Seminary of America",
+"https://www.rabbinical.org/"
+],
+[
+"Roberts Wesleyan University",
+"https://www.roberts.edu/"
+],
+[
+"St Bernard's School of Theology and Ministry",
+"https://www.stbernards.edu/"
+],
+[
+"St. Thomas Aquinas College",
+"https://www.stac.edu/"
+],
+[
+"Sh'or Yoshuv Rabbinical College",
+"https://www.shoryoshuv.org/"
+],
+[
+"St. Joseph's University-New York",
+"https://www.sjny.edu/"
+],
+[
+"Saint Vladimirs Orthodox Theological Seminary",
+"https://www.svots.edu/"
+],
+[
+"St. John Fisher University",
+"https://www.sjf.edu/"
+],
+[
+"SUNY-System Office",
+"https://www.suny.edu/"
+],
+[
+"SUNY College of Technology at Alfred",
+"https://www.alfredstate.edu/"
+],
+[
+"SUNY College of Technology at Canton",
+"https://www.canton.edu/"
+],
+[
+"SUNY College of Technology at Delhi",
+"https://www.delhi.edu/"
+],
+[
+"SUNY Morrisville",
+"https://www.morrisville.edu/"
+],
+[
+"SUNY at Purchase College",
+"https://www.purchase.edu/"
+],
+[
+"SUNY College of Optometry",
+"https://www.sunyopt.edu/"
+],
+[
+"SUNY Old Westbury",
+"https://www.oldwestbury.edu/"
+],
+[
+"Empire State University",
+"https://www.sunyempire.edu/"
+],
+[
+"Upstate Medical University",
+"https://www.upstate.edu/"
+],
+[
+"Talmudical Seminary Oholei Torah",
+"https://www.tsot.edu/"
+],
+[
+"Talmudical Institute of Upstate New York",
+"https://www.tiuny.org/"
+],
+[
+"Torah Temimah Talmudical Seminary",
+"https://www.torahtemimahtalmudicalseminary.com/"
+],
+[
+"Trocaire College",
+"https://www.trocaire.edu/"
+],
+[
+"Excelsior University",
+"https://www.excelsior.edu/"
+],
+[
+"Union Theological Seminary in the City of New York",
+"https://www.utsnyc.edu/"
+],
+[
+"United Talmudical Seminary",
+"https://www.utsny.edu/"
+],
+[
+"Villa Maria College",
+"https://www.villa.edu/"
+],
+[
+"School of Visual Arts",
+"https://www.sva.edu/"
+],
+[
+"Webb Institute",
+"https://www.webb.edu/"
+],
+[
+"The College of Westchester",
+"https://www.cw.edu/"
+],
+[
+"Yeshiva Karlin Stolin",
+"https://www.yeshivakarlinstolin.org/"
+],
+[
+"Yeshiva Derech Chaim",
+"https://www.ydc.edu/"
+],
+[
+"Yeshiva of Nitra Rabbinical College",
+"https://www.yeshivaofnitra.org/"
+],
+[
+"Yeshivath Shaar Hatorah",
+"https://www.shaarhatorah.edu/"
+],
+[
+"Yeshivath Viznitz",
+"https://www.yeshivathviznitz.com/"
+],
+[
+"Yeshivath Zichron Moshe",
+"https://www.yeshivathzichronmoshe.com/"
+],
+[
+"Barton College",
+"https://www.barton.edu/"
+],
+[
+"Belmont Abbey College",
+"https://www.belmontabbeycollege.edu/"
+],
+[
+"Brevard College",
+"https://www.brevard.edu/"
+],
+[
+"Cabarrus College of Health Sciences",
+"https://www.cabarruscollege.edu/"
+],
+[
+"Chowan University",
+"https://www.chowan.edu/"
+],
+[
+"Gardner-Webb University",
+"https://www.gardner-webb.edu/"
+],
+[
+"Heritage Bible College",
+"https://www.heritagebiblecollege.edu/"
+],
+[
+"Lees-McRae College",
+"https://www.lmc.edu/"
+],
+[
+"Mars Hill University",
+"https://www.mhu.edu/"
+],
+[
+"Methodist University",
+"https://www.methodist.edu/"
+],
+[
+"Miller-Motte College-Wilmington",
+"https://www.miller-motte.edu/"
+],
+[
+"University of North Carolina System",
+"https://www.northcarolina.edu/"
+],
+[
+"University of North Carolina School of the Arts",
+"https://www.uncsa.edu/"
+],
+[
+"North Carolina Wesleyan University",
+"https://www.ncwu.edu/"
+],
+[
+"University of North Carolina at Pembroke",
+"https://www.uncp.edu/"
+],
+[
+"Pfeiffer University",
+"https://www.pfeiffer.edu/"
+],
+[
+"Mid-Atlantic Christian University",
+"https://www.macuniversity.edu/"
+],
+[
+"Salem College",
+"https://www.salem.edu/"
+],
+[
+"St. Andrews University",
+"https://www.sa.edu/"
+],
+[
+"Southeastern Baptist Theological Seminary",
+"https://www.collegeatsoutheastern.com/"
+],
+[
+"Watts College of Nursing",
+"https://www.wattscollegeofnursing.edu/"
+],
+[
+"Carolina Christian College",
+"https://www.carolina.edu/"
+],
+[
+"Bismarck State College",
+"https://www.bismarckstate.edu/"
+],
+[
+"Nueta Hidatsa Sahnish College",
+"https://www.nhsc.edu/"
+],
+[
+"University of Mary",
+"https://www.umary.edu/"
+],
+[
+"Mayville State University",
+"https://www.mayvillestate.edu/"
+],
+[
+"Sitting Bull College",
+"https://www.sittingbull.edu/"
+],
+[
+"Turtle Mountain Community College",
+"https://www.tm.edu/"
+],
+[
+"United Tribes Technical College",
+"https://www.uttc.edu/"
+],
+[
+"Allegheny Wesleyan College",
+"https://www.awc.edu/"
+],
+[
+"Art Academy of Cincinnati",
+"https://www.artacademy.edu/"
+],
+[
+"Athenaeum of Ohio",
+"https://www.athenaeum.edu/"
+],
+[
+"Aultman College of Nursing and Health Sciences",
+"https://www.aultmancollege.edu/"
+],
+[
+"The Christ College of Nursing and Health Sciences",
+"https://www.thechristcollege.edu/"
+],
+[
+"Cincinnati College of Mortuary Science",
+"https://www.ccms.edu/"
+],
+[
+"University of Cincinnati-Clermont College",
+"https://www.ucclermont.edu/"
+],
+[
+"University of Cincinnati-Blue Ash College",
+"https://www.ucblueash.edu/"
+],
+[
+"Ohio Christian University",
+"https://www.ohiochristian.edu/"
+],
+[
+"Cleveland Institute of Art",
+"https://www.cia.edu/"
+],
+[
+"Cleveland Institute of Music",
+"https://www.cim.edu/"
+],
+[
+"Columbus College of Art & Design",
+"https://www.ccad.edu/"
+],
+[
+"Gods Bible School and College",
+"https://www.gbs.edu/"
+],
+[
+"Good Samaritan College of Nursing and Health Science",
+"https://www.gscollege.edu/"
+],
+[
+"Hebrew Union College-Jewish Institute of Religion",
+"https://www.huc.edu/"
+],
+[
+"John Carroll University",
+"https://www.jcu.edu/"
+],
+[
+"Kettering College",
+"https://www.kc.edu/"
+],
+[
+"Lake Erie College",
+"https://www.lec.edu/"
+],
+[
+"Lourdes University",
+"https://www.lourdes.edu/"
+],
+[
+"Mercy College of Ohio",
+"https://www.mercycollege.edu/"
+],
+[
+"Methodist Theological School in Ohio",
+"https://www.mtso.edu/"
+],
+[
+"Mount Carmel College of Nursing",
+"https://www.mccn.edu/"
+],
+[
+"University of Mount Union",
+"https://www.mountunion.edu/"
+],
+[
+"Mount Vernon Nazarene University",
+"https://www.mvnu.edu/"
+],
+[
+"Northeast Ohio Medical University",
+"https://www.neomed.edu/"
+],
+[
+"University of Northwestern Ohio",
+"https://www.unoh.edu/"
+],
+[
+"Ohio Dominican University",
+"https://www.ohiodominican.edu/"
+],
+[
+"Payne Theological Seminary",
+"https://www.payneseminary.edu/"
+],
+[
+"Pontifical College Josephinum",
+"https://www.pcj.edu/"
+],
+[
+"Professional Skills Institute",
+"https://www.proskills.edu/"
+],
+[
+"University of Rio Grande",
+"https://www.rio.edu/"
+],
+[
+"The Modern College of Design",
+"https://www.themodern.edu/"
+],
+[
+"Franciscan University of Steubenville",
+"https://www.franciscan.edu/"
+],
+[
+"Tri-State Bible College",
+"https://www.tsbc.edu/"
+],
+[
+"United Theological Seminary",
+"https://www.united.edu/"
+],
+[
+"Ursuline College",
+"https://www.ursuline.edu/"
+],
+[
+"Walsh University",
+"https://www.walsh.edu/"
+],
+[
+"Washington State College of Ohio",
+"https://www.wsco.edu/"
+],
+[
+"Winebrenner Theological Seminary",
+"https://www.winebrenner.edu/"
+],
+[
+"Bacone College",
+"https://www.bacone.edu/"
+],
+[
+"Oklahoma Wesleyan University",
+"https://www.okwu.edu/"
+],
+[
+"Randall University",
+"https://www.ru.edu/"
+],
+[
+"Spartan College of Aeronautics and Technology",
+"https://www.spartan.edu/"
+],
+[
+"Northwestern Oklahoma State University",
+"https://www.nwosu.edu/"
+],
+[
+"University of Oklahoma-Health Sciences Center",
+"https://www.ouhsc.edu/"
+],
+[
+"Oklahoma Panhandle State University",
+"https://www.opsu.edu/"
+],
+[
+"Oklahoma State University-Oklahoma City",
+"https://www.osuokc.edu/"
+],
+[
+"Oklahoma State University Institute of Technology",
+"https://www.osuit.edu/"
+],
+[
+"Southeastern Oklahoma State University",
+"https://www.se.edu/"
+],
+[
+"Southwestern Christian University",
+"https://www.swcu.edu/"
+],
+[
+"Southwestern Oklahoma State University",
+"https://www.swosu.edu/"
+],
+[
+"Sumner College",
+"https://www.sumnercollege.edu/"
+],
+[
+"New Hope Christian College-Eugene",
+"https://www.newhope.edu/"
+],
+[
+"Mount Angel Seminary",
+"https://www.mountangelabbey.org/"
+],
+[
+"National University of Natural Medicine",
+"https://www.nunm.edu/"
+],
+[
+"Bushnell University",
+"https://www.bushnell.edu/"
+],
+[
+"Warner Pacific University",
+"https://www.warnerpacific.edu/"
+],
+[
+"Corban University",
+"https://www.corban.edu/"
+],
+[
+"Western Seminary",
+"https://www.westernseminary.edu/"
+],
+[
+"Western Oregon University",
+"https://www.wou.edu/"
+],
+[
+"University of Western States",
+"https://www.uws.edu/"
+],
+[
+"Bryn Athyn College of the New Church",
+"https://www.brynathyn.edu/"
+],
+[
+"Albright College",
+"https://www.albright.edu/"
+],
+[
+"DeSales University",
+"https://www.desales.edu/"
+],
+[
+"American College of Financial Services",
+"https://www.theamericancollege.edu/"
+],
+[
+"Missio Theological Seminary",
+"https://www.missio.edu/"
+],
+[
+"Cedar Crest College",
+"https://www.cedarcrest.edu/"
+],
+[
+"Central Penn College",
+"https://www.centralpenn.edu/"
+],
+[
+"Chestnut Hill College",
+"https://www.chc.edu/"
+],
+[
+"Curtis Institute of Music",
+"https://www.curtis.edu/"
+],
+[
+"Eastern University",
+"https://www.eastern.edu/"
+],
+[
+"Gratz College",
+"https://www.gratz.edu/"
+],
+[
+"Grove City College",
+"https://www.gcc.edu/"
+],
+[
+"Holy Family University",
+"https://www.holyfamily.edu/"
+],
+[
+"Immaculata University",
+"https://www.immaculata.edu/"
+],
+[
+"Keystone College",
+"https://www.keystone.edu/"
+],
+[
+"La Roche University",
+"https://www.laroche.edu/"
+],
+[
+"La Salle University",
+"https://www.lasalle.edu/"
+],
+[
+"Lancaster Bible College",
+"https://www.lbc.edu/"
+],
+[
+"Lancaster Theological Seminary",
+"https://www.lancasterseminary.edu/"
+],
+[
+"United Lutheran Seminary",
+"https://www.unitedlutheranseminary.edu/"
+],
+[
+"Misericordia University",
+"https://www.misericordia.edu/"
+],
+[
+"Moore College of Art and Design",
+"https://www.moore.edu/"
+],
+[
+"Mount Aloysius College",
+"https://www.mtaloy.edu/"
+],
+[
+"Muhlenberg College",
+"https://www.muhlenberg.edu/"
+],
+[
+"Salus University",
+"https://www.salus.edu/"
+],
+[
+"Pennsylvania State System of Higher Education-Central Office",
+"https://www.passhe.edu/"
+],
+[
+"Peirce College",
+"https://www.peirce.edu/"
+],
+[
+"Pennsylvania Academy of the Fine Arts",
+"https://www.pafa.org/"
+],
+[
+"Pennsylvania College of Art and Design",
+"https://www.pcad.edu/"
+],
+[
+"Cairn University-Langhorne",
+"https://www.cairn.edu/"
+],
+[
+"Pittsburgh Theological Seminary",
+"https://www.pts.edu/"
+],
+[
+"Reconstructionist Rabbinical College",
+"https://www.rrc.edu/"
+],
+[
+"Walnut Hill College",
+"https://www.walnuthillcollege.edu/"
+],
+[
+"Rosemont College",
+"https://www.rosemont.edu/"
+],
+[
+"Saint Francis University",
+"https://www.francis.edu/"
+],
+[
+"Saint Vincent Seminary",
+"https://www.saintvincentseminary.edu/"
+],
+[
+"Seton Hill University",
+"https://www.setonhill.edu/"
+],
+[
+"Saint Charles Borromeo Seminary-Overbrook",
+"https://www.scs.edu/"
+],
+[
+"Talmudical Yeshiva of Philadelphia",
+"https://www.meterware.com/"
+],
+[
+"Theological Seminary of the Reformed Episcopal Church",
+"https://www.reseminary.edu/"
+],
+[
+"Thiel College",
+"https://www.thiel.edu/"
+],
+[
+"Trinity Anglican Seminary",
+"https://www.tas.edu/"
+],
+[
+"University of Valley Forge",
+"https://www.valleyforge.edu/"
+],
+[
+"Wilson College",
+"https://www.wilson.edu/"
+],
+[
+"Yeshivath Beth Moshe",
+"https://www.yeshivabethmoshe.com/"
+],
+[
+"Rhode Island School of Design",
+"https://www.risd.edu/"
+],
+[
+"Salve Regina University",
+"https://www.salve.edu/"
+],
+[
+"Northpoint Bible College",
+"https://www.northpoint.edu/"
+],
+[
+"Charleston Southern University",
+"https://www.charlestonsouthern.edu/"
+],
+[
+"Southern Wesleyan University",
+"https://www.swu.edu/"
+],
+[
+"Columbia International University",
+"https://www.ciu.edu/"
+],
+[
+"Converse University",
+"https://www.converse.edu/"
+],
+[
+"Erskine College",
+"https://www.erskine.edu/"
+],
+[
+"Limestone University",
+"https://www.limestone.edu/"
+],
+[
+"North Greenville University",
+"https://www.ngu.edu/"
+],
+[
+"Sherman College of Chiropractic",
+"https://www.sherman.edu/"
+],
+[
+"Mount Marty University",
+"https://www.mountmarty.edu/"
+],
+[
+"National American University-Rapid City",
+"https://www.national.edu/"
+],
+[
+"Kairos University",
+"https://www.kairos.edu/"
+],
+[
+"Oglala Lakota College",
+"https://www.olc.edu/"
+],
+[
+"Sinte Gleska University",
+"https://www.sintegleska.edu/"
+],
+[
+"Baptist Health Sciences University",
+"https://www.baptistu.edu/"
+],
+[
+"Bryan College-Dayton",
+"https://www.bryan.edu/"
+],
+[
+"Pentecostal Theological Seminary",
+"https://www.ptseminary.edu/"
+],
+[
+"Cumberland University",
+"https://www.cumberland.edu/"
+],
+[
+"Chattanooga College Medical Dental and & Technical Careers",
+"https://www.chattanoogacollege.edu/"
+],
+[
+"Welch College",
+"https://www.welch.edu/"
+],
+[
+"Freed-Hardeman University",
+"https://www.fhu.edu/"
+],
+[
+"Johnson University",
+"https://www.johnsonu.edu/"
+],
+[
+"South College",
+"https://www.south.edu/"
+],
+[
+"Lee University",
+"https://www.leeuniversity.edu/"
+],
+[
+"The University of Tennessee Southern",
+"https://www.utsouthern.edu/"
+],
+[
+"Memphis Theological Seminary",
+"https://www.memphisseminary.edu/"
+],
+[
+"Middle Tennessee School of Anesthesia Inc",
+"https://www.mtsa.edu/"
+],
+[
+"The University of the South",
+"https://www.sewanee.edu/"
+],
+[
+"Southern Adventist University",
+"https://www.southern.edu/"
+],
+[
+"Southern College of Optometry",
+"https://www.sco.edu/"
+],
+[
+"Tennessee Wesleyan University",
+"https://www.tnwesleyan.edu/"
+],
+[
+"Trevecca Nazarene University",
+"https://www.trevecca.edu/"
+],
+[
+"Amberton University",
+"https://www.amberton.edu/"
+],
+[
+"Arlington Baptist University",
+"https://www.abu.edu/"
+],
+[
+"Austin Presbyterian Theological Seminary",
+"https://www.austinseminary.edu/"
+],
+[
+"Baptist Health System School of Health Professions",
+"https://www.bshp.edu/"
+],
+[
+"Baptist Missionary Association Theological Seminary",
+"https://www.bmats.edu/"
+],
+[
+"Brazosport College",
+"https://www.brazosport.edu/"
+],
+[
+"Concordia University Texas",
+"https://www.concordia.edu/"
+],
+[
+"Dallas Christian College",
+"https://www.dallas.edu/"
+],
+[
+"Dallas Theological Seminary",
+"https://www.dts.edu/"
+],
+[
+"Episcopal Theological Seminary of the Southwest",
+"https://www.ssw.edu/"
+],
+[
+"Hardin-Simmons University",
+"https://www.hsutx.edu/"
+],
+[
+"Houston Christian University",
+"https://www.hc.edu/"
+],
+[
+"University of Houston-Clear Lake",
+"https://www.uhcl.edu/"
+],
+[
+"University of Houston-Victoria",
+"https://www.uhv.edu/"
+],
+[
+"Howard Payne University",
+"https://www.hputx.edu/"
+],
+[
+"Lubbock Christian University",
+"https://www.lcu.edu/"
+],
+[
+"University of Mary Hardin-Baylor",
+"https://www.go.umhb.edu/"
+],
+[
+"Midland College",
+"https://www.midland.edu/"
+],
+[
+"Wade College",
+"https://www.wadecollege.edu/"
+],
+[
+"Oblate School of Theology",
+"https://www.ost.edu/"
+],
+[
+"San Jacinto Community College",
+"https://www.sanjac.edu/"
+],
+[
+"Nelson University",
+"https://www.nelson.edu/"
+],
+[
+"Southwestern Adventist University",
+"https://www.swau.edu/"
+],
+[
+"The University of Texas Health Science Center at San Antonio",
+"https://www.uthscsa.edu/"
+],
+[
+"Texas A & M University-System Office",
+"https://www.tamus.edu/"
+],
+[
+"Texas Chiropractic College Foundation Inc",
+"https://www.txchiro.edu/"
+],
+[
+"Texas Lutheran University",
+"https://www.tlu.edu/"
+],
+[
+"The University of Texas System Office",
+"https://www.utsystem.edu/"
+],
+[
+"The University of Texas Health Science Center at Houston",
+"https://www.uth.edu/"
+],
+[
+"Eagle Gate College-Murray",
+"https://www.eaglegatecollege.edu/"
+],
+[
+"Ensign College",
+"https://www.ensign.edu/"
+],
+[
+"SIT Graduate Institute",
+"https://www.sit.edu/"
+],
+[
+"Vermont State Colleges-Office of the Chancellor",
+"https://www.vsc.edu/"
+],
+[
+"Vermont State University",
+"https://www.vermontstate.edu/"
+],
+[
+"Bluefield University",
+"https://www.bluefield.edu/"
+],
+[
+"Emory & Henry University",
+"https://www.emoryhenry.edu/"
+],
+[
+"Ferrum College",
+"https://www.ferrum.edu/"
+],
+[
+"Centra College",
+"https://www.centrahealth.com/"
+],
+[
+"Mary Baldwin University",
+"https://www.marybaldwin.edu/"
+],
+[
+"Sentara College of Health Sciences",
+"https://www.sentara.edu/"
+],
+[
+"Randolph College",
+"https://www.randolphcollege.edu/"
+],
+[
+"Bon Secours Memorial College of Nursing",
+"https://www.bsmcon.edu/"
+],
+[
+"Riverside College of Health Careers",
+"https://www.riversideonline.com/"
+],
+[
+"Southeastern Free Will Baptist Bible College",
+"https://www.sfwbc.edu/"
+],
+[
+"Union Presbyterian Seminary",
+"https://www.upsem.edu/"
+],
+[
+"University of Virginia's College at Wise",
+"https://www.uvawise.edu/"
+],
+[
+"Virginia Wesleyan University",
+"https://www.vwu.edu/"
+],
+[
+"Centralia College",
+"https://www.centralia.edu/"
+],
+[
+"Cornish College of the Arts",
+"https://www.cornish.edu/"
+],
+[
+"Edmonds College",
+"https://www.edmonds.edu/"
+],
+[
+"Heritage University",
+"https://www.heritage.edu/"
+],
+[
+"Lake Washington Institute of Technology",
+"https://www.lwtech.edu/"
+],
+[
+"North Seattle College",
+"https://www.northseattle.edu/"
+],
+[
+"Northwest University",
+"https://www.northwestu.edu/"
+],
+[
+"Olympic College",
+"https://www.olympic.edu/"
+],
+[
+"Peninsula College",
+"https://www.pencol.edu/"
+],
+[
+"South Seattle College",
+"https://www.southseattle.edu/"
+],
+[
+"Appalachian Bible College",
+"https://www.abc.edu/"
+],
+[
+"Concord University",
+"https://www.concord.edu/"
+],
+[
+"Glenville State University",
+"https://www.glenville.edu/"
+],
+[
+"Potomac State College of West Virginia University",
+"https://www.potomacstatecollege.edu/"
+],
+[
+"Salem University",
+"https://www.salemu.edu/"
+],
+[
+"Shepherd University",
+"https://www.shepherd.edu/"
+],
+[
+"West Virginia School of Osteopathic Medicine",
+"https://www.wvsom.edu/"
+],
+[
+"West Liberty University",
+"https://www.westliberty.edu/"
+],
+[
+"West Virginia University Institute of Technology",
+"https://www.wvutech.edu/"
+],
+[
+"West Virginia Junior College-Morgantown",
+"https://www.wvjc.edu/"
+],
+[
+"Wheeling University",
+"https://www.wheeling.edu/"
+],
+[
+"Bellin College",
+"https://www.bellincollege.edu/"
+],
+[
+"Lakeland University",
+"https://www.lakeland.edu/"
+],
+[
+"Maranatha Baptist University",
+"https://www.mbu.edu/"
+],
+[
+"Milwaukee Institute of Art & Design",
+"https://www.miad.edu/"
+],
+[
+"Mount Mary University",
+"https://www.mtmary.edu/"
+],
+[
+"Nashotah House",
+"https://www.nashotah.edu/"
+],
+[
+"Sacred Heart Seminary and School of Theology",
+"https://www.shsst.edu/"
+],
+[
+"Saint Norbert College",
+"https://www.snc.edu/"
+],
+[
+"Viterbo University",
+"https://www.viterbo.edu/"
+],
+[
+"Wisconsin School of Professional Psychology",
+"https://www.wspp.edu/"
+],
+[
+"University of Wisconsin-Parkside Flex",
+"https://www.flex.wisconsin.edu/"
+],
+[
+"American Samoa Community College",
+"https://www.amsamoa.edu/"
+],
+[
+"Guam Community College",
+"https://www.guamcc.edu/"
+],
+[
+"University of Guam",
+"https://www.uog.edu/"
+],
+[
+"Northern Marianas College",
+"https://www.marianas.edu/"
+],
+[
+"Universidad Adventista de las Antillas",
+"https://www.uaa.edu/"
+],
+[
+"Atlantic University",
+"https://www.atlanticu.edu/"
+],
+[
+"Universidad Central de Bayamon",
+"https://www.ucb.edu.pr/"
+],
+[
+"Columbia Central University-Caguas",
+"https://www.columbiacentral.edu/"
+],
+[
+"Caribbean University-Ponce",
+"https://www.caribbean.edu/"
+],
+[
+"Pontifical Catholic University of Puerto Rico-Ponce",
+"https://www.pucpr.edu/"
+],
+[
+"CEM College-Humacao",
+"https://www.cemcollege.edu/"
+],
+[
+"Universidad Teologica del Caribe",
+"https://www.utcpr.edu/"
+],
+[
+"Colegio Universitario de San Juan",
+"https://www.cunisanjuan.edu/"
+],
+[
+"Sistema Universitario Ana G. Mendez",
+"https://www.uagm.edu/"
+],
+[
+"Puerto Rico Conservatory of Music",
+"https://www.cmpr.edu/"
+],
+[
+"Center for Advanced Studies On Puerto Rico and the Caribbean",
+"https://www.ceaprc.edu/"
+],
+[
+"EDP University of Puerto Rico-Manati",
+"https://www.edpuniversity.edu/"
+],
+[
+"Escuela de Artes Plasticas y Diseno de Puerto Rico",
+"https://www.eap.edu/"
+],
+[
+"Huertas College",
+"https://www.huertas.edu/"
+],
+[
+"Humacao Community College",
+"https://www.hccpr.edu/"
+],
+[
+"Inter American University of Puerto Rico-Metro",
+"https://www.metro.inter.edu/"
+],
+[
+"NUC University",
+"https://www.nuc.edu/"
+],
+[
+"Ponce Health Sciences University",
+"https://www.psm.edu/"
+],
+[
+"University of Puerto Rico-Aguadilla",
+"https://www.uprag.edu/"
+],
+[
+"University of Puerto Rico-Arecibo",
+"https://www.upra.edu/"
+],
+[
+"University of Puerto Rico-Bayamon",
+"https://www.uprb.edu/"
+],
+[
+"University of Puerto Rico-Carolina",
+"https://www.uprc.edu/"
+],
+[
+"University of Puerto Rico-Utuado",
+"https://www.uprutuado.edu/"
+],
+[
+"University of Puerto Rico-Mayaguez",
+"https://www.uprm.edu/"
+],
+[
+"University of Puerto Rico at Ponce",
+"https://www.uprp.edu/"
+],
+[
+"University of Puerto Rico-Rio Piedras",
+"https://www.uprrp.edu/"
+],
+[
+"Universidad del Sagrado Corazon",
+"https://www.sagrado.edu/"
+],
+[
+"Seminario Evangelico de Puerto Rico",
+"https://www.se-pr.edu/"
+],
+[
+"Universidad Central Del Caribe",
+"https://www.uccaribe.edu/"
+],
+[
+"College of Micronesia-FSM",
+"https://www.comfsm.fm/"
+],
+[
+"University of the Virgin Islands",
+"https://www.uvi.edu/"
+],
+[
+"Parker University",
+"https://www.parker.edu/"
+],
+[
+"City College-Hollywood",
+"https://www.citycollege.edu/"
+],
+[
+"Bais Medrash Elyon",
+"https://www.baismedroshelyon.com/"
+],
+[
+"Antioch University-Santa Barbara",
+"https://www.antiochsb.edu/"
+],
+[
+"Mid-America Christian University",
+"https://www.macu.edu/"
+],
+[
+"HJ International Graduate School for Peace and Public Leadership",
+"https://www.uts.edu/"
+],
+[
+"Beckfield College-Florence",
+"https://www.beckfield.edu/"
+],
+[
+"University of Louisiana-System Administration",
+"https://www.ulsystem.edu/"
+],
+[
+"Ecumenical Theological Seminary",
+"https://www.etseminary.edu/"
+],
+[
+"Landmark College",
+"https://www.landmark.edu/"
+],
+[
+"Yeshiva Gedolah of Greater Detroit",
+"https://www.yeshivagedolahgreaterdetroit.com/"
+],
+[
+"Platt College-Ontario",
+"https://www.plattcollege.edu/"
+],
+[
+"Platt College-Aurora",
+"https://www.plattcolorado.edu/"
+],
+[
+"University of Massachusetts Global",
+"https://www.umassglobal.edu/"
+],
+[
+"Montana Bible College",
+"https://www.montanabiblecollege.edu/"
+],
+[
+"Yeshivah Gedolah Rabbinical College",
+"https://www.lecfl.com/"
+],
+[
+"South Florida Bible College and Theological Seminary",
+"https://www.sfbc.edu/"
+],
+[
+"New York Academy of Art",
+"https://www.nyaa.edu/"
+],
+[
+"Nossi College of Art and Design",
+"https://www.nossi.edu/"
+],
+[
+"Massachusetts School of Law",
+"https://www.mslaw.edu/"
+],
+[
+"Oregon College of Oriental Medicine",
+"https://www.ocom.edu/"
+],
+[
+"Fremont University",
+"https://www.fremont.edu/"
+],
+[
+"Adler Graduate School",
+"https://www.alfredadler.edu/"
+],
+[
+"Yeshiva Gedolah Imrei Yosef D'spinka",
+"https://www.spinka58st.com/"
+],
+[
+"Universal Technology College of Puerto Rico",
+"https://www.unitecpr.edu/"
+],
+[
+"College of the Marshall Islands",
+"https://www.cmi.edu/"
+],
+[
+"Northwest College of Art & Design",
+"https://www.ncad.edu/"
+],
+[
+"University of Washington-Bothell Campus",
+"https://www.uwb.edu/"
+],
+[
+"University of Washington-Tacoma Campus",
+"https://www.tacoma.uw.edu/"
+],
+[
+"Valley College-Martinsburg",
+"https://www.valley.edu/"
+],
+[
+"Pacific College of Health and Science",
+"https://www.pacificcollege.edu/"
+],
+[
+"Center for Advanced Legal Studies",
+"https://www.paralegal.edu/"
+],
+[
+"Northwest Indian College",
+"https://www.nwic.edu/"
+],
+[
+"Provo College",
+"https://www.provocollege.edu/"
+],
+[
+"Colorado Chinese Medicine University",
+"https://www.ccmu.edu/"
+],
+[
+"Phoenix Seminary",
+"https://www.ps.edu/"
+],
+[
+"Midwest College of Oriental Medicine-Racine",
+"https://www.acupuncture.edu/"
+],
+[
+"Beacon College",
+"https://www.beaconcollege.edu/"
+],
+[
+"Acupuncture and Integrative Medicine College-Berkeley",
+"https://www.aimc.edu/"
+],
+[
+"University of the Potomac-VA Campus",
+"https://www.potomac.edu/"
+],
+[
+"Rabbi Jacob Joseph School",
+"https://www.rabbijacobjoseph.com/"
+],
+[
+"Albert Einstein College of Medicine",
+"https://www.einsteinmed.edu/"
+],
+[
+"Everglades University",
+"https://www.evergladesuniversity.edu/"
+],
+[
+"College of Biblical Studies-Houston",
+"https://www.cbshouston.edu/"
+],
+[
+"The College of Health Care Professions-Northwest",
+"https://www.chcp.edu/"
+],
+[
+"Southern California Institute of Technology",
+"https://www.scitech.edu/"
+],
+[
+"Soka University of America",
+"https://www.soka.edu/"
+],
+[
+"World Mission University",
+"https://www.wmu.edu/"
+],
+[
+"Yo San University of Traditional Chinese Medicine",
+"https://www.yosan.edu/"
+],
+[
+"Yeshivas Novominsk",
+"https://www.yeshivasnovominsk.com/"
+],
+[
+"Rabbinical College of Ohr Shimon Yisroel",
+"https://www.ohr-sy.com/"
+],
+[
+"Pacific Bible College",
+"https://www.pacificbible.edu/"
+],
+[
+"Florida National University",
+"https://www.fnu.edu/"
+],
+[
+"Erikson Institute",
+"https://www.erikson.edu/"
+],
+[
+"South Texas College",
+"https://www.southtexascollege.edu/"
+],
+[
+"College of Menominee Nation",
+"https://www.menominee.edu/"
+],
+[
+"Phillips Theological Seminary",
+"https://www.ptstulsa.edu/"
+],
+[
+"The University of Texas MD Anderson Cancer Center",
+"https://www.mdanderson.org/"
+],
+[
+"Messenger College",
+"https://www.messengercollege.edu/"
+],
+[
+"New York College of Health Professions",
+"https://www.nycollege.edu/"
+],
+[
+"Centura College-Chesapeake",
+"https://www.centuracollege.edu/"
+],
+[
+"Sonoran University of Health Sciences",
+"https://www.sonoran.edu/"
+],
+[
+"Yeshiva D'monsey Rabbinical College",
+"https://www.yeshivadmonsey.com/"
+],
+[
+"Bakke Graduate University",
+"https://www.bgu.edu/"
+],
+[
+"Arizona Board of Regents",
+"https://www.azregents.edu/"
+],
+[
+"Arizona College of Nursing-Tempe",
+"https://www.arizonacollege.edu/"
+],
+[
+"Eastern International College-Jersey City",
+"https://www.eicollege.edu/"
+],
+[
+"Pacific College",
+"https://www.pacific-college.edu/"
+],
+[
+"Compu-Med Vocational Careers Corp",
+"https://www.compumed.edu/"
+],
+[
+"Southeastern College-West Palm Beach",
+"https://www.sec.edu/"
+],
+[
+"Minnesota State Colleges and Universities System Office",
+"https://www.minnstate.edu/"
+],
+[
+"American College of Acupuncture and Oriental Med",
+"https://www.acaom.edu/"
+],
+[
+"AOMA Graduate School of Integrative Medicine",
+"https://www.aoma.edu/"
+],
+[
+"San Juan Bautista School of Medicine",
+"https://www.sanjuanbautista.edu/"
+],
+[
+"Texas Health and Science University",
+"https://www.thsu.edu/"
+],
+[
+"Yeshiva of the Telshe Alumni",
+"https://www.yeshivatelshealumni.com/"
+],
+[
+"Appalachian School of Law",
+"https://www.asl.edu/"
+],
+[
+"American University of Health Sciences",
+"https://www.auhs.edu/"
+],
+[
+"Career Networks Institute",
+"https://www.cnicollege.edu/"
+],
+[
+"California Aeronautical University",
+"https://www.calaero.edu/"
+],
+[
+"Florida College of Integrative Medicine",
+"https://www.fcim.edu/"
+],
+[
+"Dewey University-Manati",
+"https://www.dewey.edu/"
+],
+[
+"Yeshiva College of the Nations Capital",
+"https://www.ycnc.org/"
+],
+[
+"Louisiana State University Health Sciences Center-Shreveport",
+"https://www.lsuhs.edu/"
+],
+[
+"Los Angeles Film School",
+"https://www.lafilm.edu/"
+],
+[
+"International Baptist College and Seminary",
+"https://www.ibcs.edu/"
+],
+[
+"University of Management and Technology",
+"https://www.umtweb.edu/"
+],
+[
+"American InterContinental University-Atlanta",
+"https://www.aiuniv.edu/"
+],
+[
+"Rancho Santiago Community College District Office",
+"https://www.rsccd.edu/"
+],
+[
+"Texas Tech University System Administration",
+"https://www.texastech.edu/"
+],
+[
+"CBD College",
+"https://www.cbd.edu/"
+],
+[
+"East West College of Natural Medicine",
+"https://www.ewcollege.edu/"
+],
+[
+"Atlantic Institute of Oriental Medicine",
+"https://www.atom.edu/"
+],
+[
+"The King's University",
+"https://www.tku.edu/"
+],
+[
+"New York College of Traditional Chinese Medicine",
+"https://www.nyctcm.edu/"
+],
+[
+"Northeastern Seminary",
+"https://www.nes.edu/"
+],
+[
+"Pacific Islands University",
+"https://www.piu.edu/"
+],
+[
+"PCI College",
+"https://www.pci-ed.com/"
+],
+[
+"Seattle Institute of East Asian Medicine",
+"https://www.sieam.edu/"
+],
+[
+"Keck Graduate Institute",
+"https://www.kgi.edu/"
+],
+[
+"New Saint Andrews College",
+"https://www.nsa.edu/"
+],
+[
+"Atenas University",
+"https://www.atenasuniversity.edu/"
+],
+[
+"Pillar College",
+"https://www.pillar.edu/"
+],
+[
+"Oregon State University-Cascades Campus",
+"https://www.osucascades.edu/"
+],
+[
+"Southern University Law Center",
+"https://www.sulc.edu/"
+],
+[
+"Richmont Graduate University",
+"https://www.richmont.edu/"
+],
+[
+"The Seattle School of Theology & Psychology",
+"https://www.theseattleschool.edu/"
+],
+[
+"Smith Chason College",
+"https://www.smithchason.edu/"
+],
+[
+"Yeshiva Shaarei Torah of Rockland",
+"https://www.yst.edu/"
+],
+[
+"American Institute of Alternative Medicine",
+"https://www.aiam.edu/"
+],
+[
+"Universidad Pentecostal Mizpa",
+"https://www.mizpa.edu/"
+],
+[
+"Nevada State University",
+"https://www.nevadastate.edu/"
+],
+[
+"Won Institute of Graduate Studies",
+"https://www.woninstitute.edu/"
+],
+[
+"Ave Maria School of Law",
+"https://www.avemarialaw.edu/"
+],
+[
+"St Louis College of Health Careers-Fenton",
+"https://www.slchc.edu/"
+],
+[
+"University of Arkansas Grantham",
+"https://www.uagrantham.edu/"
+],
+[
+"Edward Via College of Osteopathic Medicine",
+"https://www.vcom.edu/"
+],
+[
+"Faith International University",
+"https://www.faithiu.edu/"
+],
+[
+"Family of Faith Christian University",
+"https://www.familyoffaith.edu/"
+],
+[
+"Williamson Christian College",
+"https://www.williamsoncc.edu/"
+],
+[
+"InterCoast Colleges-West Covina",
+"https://www.intercoast.edu/"
+],
+[
+"American College of Healthcare Sciences",
+"https://www.achs.edu/"
+],
+[
+"Bexley Hall Seabury Western Theological Seminary Federation, Inc.",
+"https://www.bexleyseabury.edu/"
+],
+[
+"Byzantine Catholic Seminary of Saints Cyril and Methodius",
+"https://www.bcs.edu/"
+],
+[
+"ATI College-Whittier",
+"https://www.ati.edu/"
+],
+[
+"Baptist University of the Americas",
+"https://www.bua.edu/"
+],
+[
+"Beis Medrash Heichal Dovid",
+"https://www.heichaldovid.org/"
+],
+[
+"Institute of Clinical Acupuncture & Oriental Medicine",
+"https://www.orientalmedicine.edu/"
+],
+[
+"Charlotte Christian College and Theological Seminary",
+"https://www.charlottechristian.edu/"
+],
+[
+"Nightingale College",
+"https://www.nightingale.edu/"
+],
+[
+"American InterContinental University System",
+"https://www.aius.education/"
+],
+[
+"Toyota Technological Institute at Chicago",
+"https://www.ttic.edu/"
+],
+[
+"Neumont College of Computer Science",
+"https://www.neumont.edu/"
+],
+[
+"Roseman University of Health Sciences",
+"https://www.roseman.edu/"
+],
+[
+"Divine Mercy University",
+"https://www.divinemercy.edu/"
+],
+[
+"American Academy of Health and Wellness",
+"https://www.acupunctureschoolusa.com/"
+],
+[
+"Arizona School of Acupuncture and Oriental Medicine",
+"https://www.asaom.edu/"
+],
+[
+"Ave Maria University",
+"https://www.avemaria.edu/"
+],
+[
+"Cambridge College of Healthcare & Technology",
+"https://www.cambridgehealth.edu/"
+],
+[
+"ATA Career Education",
+"https://www.atafl.edu/"
+],
+[
+"Eastern School of Acupuncture and Traditional Medicine",
+"https://www.esatm.edu/"
+],
+[
+"Ecclesia College",
+"https://www.ecollege.edu/"
+],
+[
+"Los Angeles College of Music",
+"https://www.lacm.edu/"
+],
+[
+"SAE Institute of Technology-Nashville",
+"https://www.usa.sae.edu/"
+],
+[
+"Stanbridge University",
+"https://www.stanbridge.edu/"
+],
+[
+"Uta Mesivta of Kiryas Joel",
+"https://www.utam.edu/"
+],
+[
+"Harrisburg University of Science and Technology",
+"https://www.harrisburgu.edu/"
+],
+[
+"Colorado State University-System Office",
+"https://www.csusystem.edu/"
+],
+[
+"Daytona College",
+"https://www.daytonacollege.edu/"
+],
+[
+"United States University",
+"https://www.usuniversity.edu/"
+],
+[
+"Joyce University of Nursing and Health Sciences",
+"https://www.joyce.edu/"
+],
+[
+"Phoenix Institute of Herbal Medicine & Acupuncture",
+"https://www.pihma.edu/"
+],
+[
+"California Career College",
+"https://www.californiacareercollege.edu/"
+],
+[
+"University of East-West Medicine",
+"https://www.uewm.edu/"
+],
+[
+"SUM Bible College and Theological Seminary",
+"https://www.sum.edu/"
+],
+[
+"Careers Unlimited",
+"https://www.ucdh.edu/"
+],
+[
+"Arkansas State University System",
+"https://www.asusystem.edu/"
+],
+[
+"International Institute for Restorative Practices",
+"https://www.iirp.edu/"
+],
+[
+"Huntsville Bible College",
+"https://www.huntsvillebiblecollege.org/"
+],
+[
+"Gnomon",
+"https://www.gnomon.edu/"
+],
+[
+"Dragon Rises College of Oriental Medicine",
+"https://www.dragonrises.edu/"
+],
+[
+"Bais Medrash Toras Chesed",
+"https://www.bmtc.edu/"
+],
+[
+"Visible Music College",
+"https://www.visible.edu/"
+],
+[
+"Virginia Beach Theological Seminary",
+"https://www.vbts.edu/"
+],
+[
+"University of the West",
+"https://www.uwest.edu/"
+],
+[
+"American College of Education",
+"https://www.ace.edu/"
+],
+[
+"Appalachian College of Pharmacy",
+"https://www.acp.edu/"
+],
+[
+"Brite Divinity School",
+"https://www.brite.edu/"
+],
+[
+"Academy for Five Element Acupuncture",
+"https://www.acupuncturist.edu/"
+],
+[
+"Miami Regional University",
+"https://www.mru.edu/"
+],
+[
+"Yeshivas Be'er Yitzchok",
+"https://www.yeshivasbeeryitzchok.org/"
+],
+[
+"Yeshiva Toras Chaim",
+"https://www.ytclakewood.com/"
+],
+[
+"Charleston School of Law",
+"https://www.charlestonlaw.edu/"
+],
+[
+"Southwest University at El Paso",
+"https://www.southwestuniversity.edu/"
+],
+[
+"Remington College-Online Dallas",
+"https://www.remingtoncollege.edu/"
+],
+[
+"Patrick Henry College",
+"https://www.phc.edu/"
+],
+[
+"ATA College-Cincinnati",
+"https://www.ata.edu/"
+],
+[
+"Chamberlain University-Ohio",
+"https://www.chamberlain.edu/"
+],
+[
+"Institute of Taoist Education and Acupuncture",
+"https://www.itea.edu/"
+],
+[
+"Urshan University",
+"https://www.urshan.edu/"
+],
+[
+"Daoist Traditions College of Chinese Medical Arts",
+"https://www.daoisttraditions.edu/"
+],
+[
+"Yeshiva of Machzikai Hadas",
+"https://www.yeshivaofmachzikaihadas.com/"
+],
+[
+"Providence Christian College",
+"https://www.providencecc.edu/"
+],
+[
+"Pontifical John Paul II Institute for Studies on Marriage and Family",
+"https://www.johnpaulii.edu/"
+],
+[
+"Vermont College of Fine Arts",
+"https://www.vcfa.edu/"
+],
+[
+"Geisinger Commonwealth School of Medicine",
+"https://www.geisinger.edu/"
+],
+[
+"Homestead Schools",
+"https://www.homesteadschools.net/"
+],
+[
+"Horizon University",
+"https://www.horizonuniversity.edu/"
+],
+[
+"Academy for Jewish Religion California",
+"https://www.ajrca.edu/"
+],
+[
+"Angeles College",
+"https://www.angelescollege.edu/"
+],
+[
+"University of Fort Lauderdale",
+"https://www.uftl.edu/"
+],
+[
+"Pacific Rim Christian University",
+"https://www.pacrim.edu/"
+],
+[
+"Ambria College of Nursing",
+"https://www.ambria.edu/"
+],
+[
+"City Vision University",
+"https://www.cityvision.edu/"
+],
+[
+"Ascent College",
+"https://www.ascent.edu/"
+],
+[
+"Unitek College",
+"https://www.unitekcollege.edu/"
+],
+[
+"Gurnick Academy of Medical Arts",
+"https://www.gurnick.edu/"
+],
+[
+"Touro University Worldwide",
+"https://www.tuw.edu/"
+],
+[
+"Touro University California",
+"https://www.tu.edu/"
+],
+[
+"Texas A&M University-San Antonio",
+"https://www.tamusa.edu/"
+],
+[
+"Crestpoint University",
+"https://www.crestpoint.edu/"
+],
+[
+"Carolina College of Biblical Studies",
+"https://www.ccbs.edu/"
+],
+[
+"Omega Graduate School",
+"https://www.ogs.edu/"
+],
+[
+"Jung Tao School of Classical Chinese Medicine",
+"https://www.jungtao.edu/"
+],
+[
+"New York Film Academy",
+"https://www.nyfa.edu/"
+],
+[
+"American Medical Sciences Center",
+"https://www.amsc.edu/"
+],
+[
+"Jose Maria Vargas University",
+"https://www.jmvu.edu/"
+],
+[
+"Shepherds Theological Seminary",
+"https://www.shepherds.edu/"
+],
+[
+"Manna University",
+"https://www.manna.edu/"
+],
+[
+"Keser Torah-Mayan Hatalmud",
+"https://www.mayanhatalmud.org/"
+],
+[
+"Millennia Atlantic University",
+"https://www.maufl.edu/"
+],
+[
+"Institute for Doctoral Studies in the Visual Arts",
+"https://www.idsva.edu/"
+],
+[
+"John Paul the Great Catholic University",
+"https://www.jpcatholic.edu/"
+],
+[
+"Los Angeles Pacific University",
+"https://www.lapu.edu/"
+],
+[
+"Relay Graduate School of Education",
+"https://www.relay.edu/"
+],
+[
+"The University of America",
+"https://www.ua-edu.us/"
+],
+[
+"Catholic International University",
+"https://www.catholiciu.edu/"
+],
+[
+"Rocky Mountain University of Health Professions",
+"https://www.rm.edu/"
+],
+[
+"Criswell College",
+"https://www.criswell.edu/"
+],
+[
+"American Medical Academy",
+"https://www.ama.edu/"
+],
+[
+"Sessions College for Professional Design",
+"https://www.sessions.edu/"
+],
+[
+"Bais HaMedrash and Mesivta of Baltimore",
+"https://www.bhmb.edu/"
+],
+[
+"Yeshiva Gedolah Zichron Leyma",
+"https://www.yzl.edu/"
+],
+[
+"Be'er Yaakov Talmudic Seminary",
+"https://www.byts.edu/"
+],
+[
+"California Miramar University",
+"https://www.calmu.edu/"
+],
+[
+"Rocky Vista University",
+"https://www.rvu.edu/"
+],
+[
+"Midwives College of Utah",
+"https://www.midwifery.edu/"
+],
+[
+"Future Generations University",
+"https://www.future.edu/"
+],
+[
+"Grace Mission University",
+"https://www.gm.edu/"
+],
+[
+"Sotheby's Institute of Art-NY",
+"https://www.sothebysinstitute.com/"
+],
+[
+"Mid-South Christian College",
+"https://www.midsouthchristian.edu/"
+],
+[
+"Grace School of Theology",
+"https://www.gsot.edu/"
+],
+[
+"Yeshiva Gedolah Kesser Torah",
+"https://www.yeshivagedolahkessertorah.com/"
+],
+[
+"Yeshiva Yesodei Hatorah",
+"https://www.yeshivayesodeihatorahlakewood.com/"
+],
+[
+"Sanford Burnham Prebys Medical Discovery Institute",
+"https://www.sbpdiscovery.org/"
+],
+[
+"Veritas Baptist College",
+"https://www.vbc.edu/"
+],
+[
+"South Georgia State College",
+"https://www.sgsc.edu/"
+],
+[
+"Antioch College",
+"https://www.antiochcollege.edu/"
+],
+[
+"Texas A&M University-Central Texas",
+"https://www.tamuct.edu/"
+],
+[
+"Learnet Academy Inc",
+"https://www.learnet.edu/"
+],
+[
+"Integrity College of Health",
+"https://www.ich.edu/"
+],
+[
+"Ana G. Mendez University",
+"https://www.agmu.edu/"
+],
+[
+"Washington University of Science and Technology",
+"https://www.wust.edu/"
+],
+[
+"Alabama College of Osteopathic Medicine",
+"https://www.acom.edu/"
+],
+[
+"University of West Los Angeles",
+"https://www.uwla.edu/"
+],
+[
+"Rabbinical College Ohr Yisroel",
+"https://www.rabbinicalcollegeohryisroel.com/"
+],
+[
+"High Tech High Graduate School of Education",
+"https://www.hthgse.edu/"
+],
+[
+"Lionel University",
+"https://www.lionel.edu/"
+],
+[
+"California Intercontinental University",
+"https://www.caluniversity.edu/"
+],
+[
+"American College of the Building Arts",
+"https://www.acba.edu/"
+],
+[
+"Atlantis University",
+"https://www.atlantisuniversity.edu/"
+],
+[
+"Bet Medrash Gadol Ateret Torah",
+"https://www.betmedrashgadolaterettorah.com/"
+],
+[
+"Yeshiva Ohr Yisrael",
+"https://www.yoy.edu/"
+],
+[
+"Yeshiva Sholom Shachna",
+"https://www.yeshivasholomshachna.com/"
+],
+[
+"Bethlehem College & Seminary",
+"https://www.bcsmn.edu/"
+],
+[
+"Elmezzi Graduate School of Molecular Medicine",
+"https://www.northwell.edu/"
+],
+[
+"Beth Medrash Meor Yitzchok",
+"https://www.bethmedrashmeoryitzchok.com/"
+],
+[
+"San Ignacio University",
+"https://www.sanignaciouniversity.edu/"
+],
+[
+"Valor Christian College",
+"https://www.valorcollege.edu/"
+],
+[
+"Bethany Global University",
+"https://www.bethanygu.edu/"
+],
+[
+"United International College",
+"https://www.uinternational.edu/"
+],
+[
+"Presidio Graduate School",
+"https://www.presidio.edu/"
+],
+[
+"California Jazz Conservatory",
+"https://www.cjc.edu/"
+],
+[
+"The University of Tennessee Health Science Center",
+"https://www.uthsc.edu/"
+],
+[
+"Husson University",
+"https://www.husson.edu/"
+],
+[
+"California Institute of Advanced Management",
+"https://www.ciam.edu/"
+],
+[
+"Yeshiva Zichron Aryeh",
+"https://www.yeshivazichronaryeh.com/"
+],
+[
+"Felbry College",
+"https://www.felbrycollege.edu/"
+],
+[
+"Martinsburg College",
+"https://www.martinsburgcollege.edu/"
+],
+[
+"Alhambra Medical University",
+"https://www.amu.edu/"
+],
+[
+"Central Yeshiva Beth Joseph",
+"https://www.centralyeshivabethjoseph.com/"
+],
+[
+"Abraham Lincoln University",
+"https://www.alu.edu/"
+],
+[
+"Elim Bible Institute and College",
+"https://www.elim.edu/"
+],
+[
+"Beth Medrash of Asbury Park",
+"https://www.baismedrashzichronmeir.com/"
+],
+[
+"Yeshiva Gedolah Shaarei Shmuel",
+"https://www.yeshivagedolahshaareishmuel.com/"
+],
+[
+"Claremont Lincoln University",
+"https://www.claremontlincoln.edu/"
+],
+[
+"Seattle Film Institute",
+"https://www.sfi.edu/"
+],
+[
+"Arkansas Colleges of Health Education",
+"https://www.achehealth.edu/"
+],
+[
+"Burrell College of Osteopathic Medicine",
+"https://www.burrell.edu/"
+],
+[
+"California Health Sciences University",
+"https://www.chsu.edu/"
+],
+[
+"NationsUniversity",
+"https://www.nationsu.edu/"
+],
+[
+"John Patrick University of Health and Applied Sciences",
+"https://www.jpu.edu/"
+],
+[
+"Teachers College of San Joaquin",
+"https://www.teacherscollegesj.edu/"
+],
+[
+"Wongu University of Oriental Medicine",
+"https://www.wongu.edu/"
+],
+[
+"Institute of Buddhist Studies",
+"https://www.shin-ibs.edu/"
+],
+[
+"Carolina University",
+"https://www.carolinau.edu/"
+],
+[
+"Presbyterian Theological Seminary in America",
+"https://www.ptsa.edu/"
+],
+[
+"America Evangelical University",
+"https://www.aeu.edu/"
+],
+[
+"Virginia University of Integrative Medicine",
+"https://www.vuim.edu/"
+],
+[
+"Los Angeles Academy of Figurative Art",
+"https://www.laafa.edu/"
+],
+[
+"Westcliff University",
+"https://www.westcliff.edu/"
+],
+[
+"Bolivar Technical College",
+"https://www.bolivarcollege.edu/"
+],
+[
+"Reformed University",
+"https://www.runiv.edu/"
+],
+[
+"Yeshiva Shaar Ephraim",
+"https://www.shaarephraim.org/"
+],
+[
+"California Institute of Arts & Technology",
+"https://www.ciat.edu/"
+],
+[
+"Yeshiva Bais Aharon",
+"https://www.yeshivabaisaharon.com/"
+],
+[
+"Mechon L'hoyroa",
+"https://www.mechonlhoyroa.com/"
+],
+[
+"Western Michigan University Homer Stryker M.D. School of Medicine",
+"https://www.wmed.edu/"
+],
+[
+"Yeshiva Ohr Naftoli",
+"https://www.yeshivaohrnaftoli.com/"
+],
+[
+"Bais Medrash Mayan Hatorah",
+"https://www.baismedrashmayanhatorah.com/"
+],
+[
+"Maine Media College",
+"https://www.mainemedia.edu/"
+],
+[
+"Yeshiva Kollel Tifereth Elizer",
+"https://www.yeshivakolleltiferethelizer.com/"
+],
+[
+"Union Bible College",
+"https://www.ubca.org/"
+],
+[
+"Yeshiva Gedolah Tiferes Boruch",
+"https://www.yeshivagedolahtiferesboruch.com/"
+],
+[
+"Yeshiva Chemdas Hatorah",
+"https://www.yeshivachemdashatorah.com/"
+],
+[
+"Women's Institute of Torah Seminary and College",
+"https://www.wits.edu/"
+],
+[
+"Yeshiva Gedolah Keren Hatorah",
+"https://www.yeshivagedolahkerenhatorah.com/"
+],
+[
+"Yeshiva Gedolah of Cliffwood",
+"https://www.yeshivagedolahcliffwood.com/"
+],
+[
+"Yeshivas Emek Hatorah",
+"https://www.yeshivasemekhatorah.com/"
+],
+[
+"Meridian University",
+"https://www.meridianuniversity.edu/"
+],
+[
+"Yeshiva Gedola Tiferes Yerachmiel",
+"https://www.yeshivagedolatiferesyerachmiel.com/"
+],
+[
+"Champion Christian College",
+"https://www.champion.edu/"
+],
+[
+"Reiss-Davis Graduate School",
+"https://www.reissdavis.edu/"
+],
+[
+"The University of Tennessee System Office",
+"https://www.tennessee.edu/"
+],
+[
+"Institute of Lutheran Theology",
+"https://www.ilt.edu/"
+],
+[
+"San Diego Global Knowledge University",
+"https://www.sdgku.edu/"
+],
+[
+"Yeshiva of Ocean",
+"https://www.yeshivaofocean.com/"
+],
+[
+"Congregation Talmidei Mesivta Tiferes Shmiel Aleksander",
+"https://www.yeshivaaleksander.org/"
+],
+[
+"Yeshivat Hechal Shemuel",
+"https://www.hechalshemuel.com/"
+],
+[
+"Professional University Dr. Carlos J. Borrero Rios",
+"https://www.upcjbr.university/"
+],
+[
+"Yeshiva Gedolah of Woodlake Village",
+"https://www.yeshivaohrzechariah.com/"
+],
+[
+"Yeshiva Gedola Tiferes Yaakov Yitzchok",
+"https://www.yeshivatyy.com/"
+],
+[
+"College Unbound",
+"https://www.collegeunbound.edu/"
+],
+[
+"Idaho College of Osteopathic Medicine",
+"https://www.icom.edu/"
+],
+[
+"Cal Northern School of Law",
+"https://www.calnorthern.edu/"
+],
+[
+"College of Athens",
+"https://www.collegeofathens.edu/"
+],
+[
+"Sattler College",
+"https://www.sattler.edu/"
+],
+[
+"IE New York College",
+"https://www.ienyc.edu/"
+],
+[
+"Faith Theological Seminary and Christian College",
+"https://www.ftscc.org/"
+],
+[
+"The Southwestern Baptist Theological Seminary",
+"https://www.swbts.edu/"
+],
+[
+"Lotus Professional College",
+"https://www.lotus.edu/"
+],
+[
+"Christ Mission College",
+"https://www.cmctx.edu/"
+],
+[
+"Yeshiva Yesoda Hatorah Vetz Chaim",
+"https://www.yeshivayh.org/"
+],
+[
+"North-West College-San Diego",
+"https://www.nw.edu/"
+],
+[
+"Bais Medrash of Dexter Park",
+"https://www.bmdpark.com/"
+],
+[
+"Oak Valley College",
+"https://www.oakvalley.edu/"
+],
+[
+"Alder Graduate School of Education",
+"https://www.aldergse.edu/"
+],
+[
+"Indian Bible College",
+"https://www.indianbible.org/"
+],
+[
+"Hackensack Meridian School of Medicine",
+"https://www.hmsom.edu/"
+],
+[
+"Pathways College",
+"https://www.pathwayscollege.edu/"
+],
+[
+"Agape College of Business and Science",
+"https://www.acbscollege.org/"
+],
+[
+"Newlane University",
+"https://www.newlane.edu/"
+],
+[
+"Daybreak University",
+"https://www.daybreak.edu/"
+],
+[
+"California Northstate University",
+"https://www.cnsu.edu/"
+],
+[
+"Antigua College International",
+"https://www.antigua.edu/"
+],
+[
+"Florida Academy of Nursing",
+"https://www.fan.edu/"
+],
+[
+"Lakewood University",
+"https://www.lakewood.edu/"
+],
+[
+"NewU University",
+"https://www.newu.university/"
+],
+[
+"University of Silicon Andhra",
+"https://www.uofsa.edu/"
+],
+[
+"Great Northern University",
+"https://www.greatnorthernu.org/"
+],
+[
+"Bridges Christian College",
+"https://www.bcc.edu/"
+],
+[
+"Jackson Theological Seminary",
+"https://www.jtseminary.edu/"
+],
+[
+"Redeemers University North America",
+"https://www.rccgnaseminary.org/"
+],
+[
+"Reach University",
+"https://www.reach.edu/"
+],
+[
+"Kansas Health Science University",
+"https://www.kansascom.kansashsu.org/"
+],
+[
+"Academy for Jewish Religion",
+"https://www.ajr.edu/"
+],
+[
+"Larkin University",
+"https://www.larkin.edu/"
+],
+[
+"Pontifex University",
+"https://www.pontifex.university/"
+],
+[
+"Commonwealth University of Pennsylvania",
+"https://www.commonwealthu.edu/"
+],
+[
+"Pennsylvania Western University",
+"https://www.pennwest.edu/"
+],
+[
+"Justice University",
+"https://www.justiceuniversity.edu/"
+],
+[
+"Yeshiva of Kasho",
+"https://www.yokny.org/"
+],
+[
+"Yeshivas Sanz Klauzenburg",
+"https://www.yeshivasanzk.org/"
+],
+[
+"Agora University",
+"https://www.agora.edu/"
+],
+[
+"URBE University",
+"https://www.urbeuniversity.edu/"
+],
+[
+"Gwinnett Institute",
+"https://www.gwinnettcollege.edu/"
+],
+[
+"Windsor University",
+"https://www.windsoruniversity.us/"
+],
+[
+"Ricketts Great Books College",
+"https://www.rickettsgreatbookscollege.org/"
+],
+[
+"Mosdos Yaakov V'Yisroel",
+"https://www.myy.edu/"
+],
+[
+"Southwest University of Naprapathic Medicine",
+"https://www.sunm.edu/"
+],
+[
+"Kennedy University of Baptist",
+"https://www.kennedy.edu.pl/"
+],
+[
+"Doral College",
+"https://www.doral.edu/"
+],
+[
+"EDvance College",
+"https://www.edvance.edu/"
+]
+]
+}

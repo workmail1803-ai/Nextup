@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import {
-    ArrowLeft, BarChart3, Calendar, Images, ClipboardList, FolderKanban, Globe, LayoutDashboard,
+    ArrowLeft, BarChart3, Calendar, CalendarClock, Images, ClipboardList, FolderKanban, Globe, LayoutDashboard,
     Loader2, MessageSquare, Package, Quote, RefreshCw, Users, Wallet,
 } from "lucide-react";
 import { db, Package as PackageType, Enrollment, Message, Destination } from "@/lib/supabase";
@@ -15,9 +15,10 @@ import { FinanceSection } from "./_sections/FinanceSection";
 import { SiteStatsSection } from "./_sections/SiteStatsSection";
 import { FeaturePhotosSection } from "./_sections/FeaturePhotosSection";
 import { TestimonialsSection } from "./_sections/TestimonialsSection";
+import { AdmissionsSection } from "./_sections/AdmissionsSection";
 import { AnimatedNumber } from "@/components/internal";
 
-type Tab = "overview" | "staff" | "clients" | "appointments" | "finance" | "enrollments" | "messages" | "packages" | "destinations" | "sitestats" | "photos" | "reviews";
+type Tab = "overview" | "staff" | "clients" | "appointments" | "finance" | "enrollments" | "messages" | "packages" | "destinations" | "sitestats" | "photos" | "reviews" | "admissions";
 
 const NAV_ICONS: Record<Tab, typeof LayoutDashboard> = {
     overview: LayoutDashboard, staff: Users, clients: FolderKanban,
@@ -26,6 +27,7 @@ const NAV_ICONS: Record<Tab, typeof LayoutDashboard> = {
     sitestats: BarChart3,
     photos: Images,
     reviews: Quote,
+    admissions: CalendarClock,
 };
 
 const fade = { initial: { opacity: 0 }, animate: { opacity: 1 }, exit: { opacity: 0 }, transition: { duration: 0.15 } };
@@ -249,6 +251,7 @@ export default function AdminPage() {
         { id: "messages" as Tab, label: "Messages", badge: stats.unreadMessages },
         { id: "packages" as Tab, label: "Packages", badge: stats.totalPackages },
         { id: "destinations" as Tab, label: "Destinations", badge: stats.totalDestinations },
+        { id: "admissions" as Tab, label: "University dates", badge: undefined },
         { id: "sitestats" as Tab, label: "Home figures", badge: undefined },
         { id: "photos" as Tab, label: "Home photos", badge: undefined },
         { id: "reviews" as Tab, label: "Reviews", badge: undefined },
@@ -347,6 +350,10 @@ export default function AdminPage() {
 
                     {activeTab === "photos" && (
                         <motion.div key="photos" {...fade}><FeaturePhotosSection /></motion.div>
+                    )}
+
+                    {activeTab === "admissions" && (
+                        <motion.div key="admissions" {...fade}><AdmissionsSection /></motion.div>
                     )}
 
                     {activeTab === "reviews" && (

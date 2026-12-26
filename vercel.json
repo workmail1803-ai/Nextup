@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "src/app/api/admissions/scheduled/route.ts": {
+      "experimentalTriggers": [{ "type": "schedule/v1beta" }]
+    }
+  },
+  "schedules": {
+    "application-dates": {
+      "schedule": "7 * * * *",
+      "function": "api/admissions/scheduled"
+    }
+  }
+}

@@ -14,6 +14,7 @@
 // =============================================================================
 
 import { WORLD_RAW } from "./world-universities";
+import usRegister from "./us-register.json";
 
 export interface BroadField {
   key: string;
@@ -237,7 +238,7 @@ const MULTI_TLD = new Set([
   "ac.uk", "edu.au", "ac.nz", "ac.jp", "edu.sg", "ac.kr", "edu.cn",
   "edu.my", "com.tr", "edu.tr", "edu.hk", "ac.in", "edu.pk", "ac.th", "edu.tw",
 ]);
-function regDomain(url: string): string {
+export function regDomain(url: string): string {
   try {
     const host = new URL(url).hostname.replace(/^www\./, "");
     const parts = host.split(".");
@@ -258,7 +259,16 @@ const CURATED_DIR: DirectoryUniversity[] = UNIVERSITIES.map((u) => ({
   scholarship: u.scholarship, note: u.note,
 }));
 
-const WORLD_DIR: DirectoryUniversity[] = WORLD_RAW
+// The US government's register of colleges (IPEDS, 2024) corrects the open dataset:
+// 77 colleges have since become universities, and 1,170 were missing.
+const renamed: Record<string, string> = usRegister.renamed;
+const hostName = (url: string) => url.toLowerCase().replace(/^https?:\/\/(www\d?\.)?/, "").split("/")[0];
+const EVERY_COUNTRY: [string, string, string][] = [
+  ...WORLD_RAW.map(([n, c, w]): [string, string, string] => [(c === "United States" && renamed[hostName(w)]) || n, c, w]),
+  ...usRegister.more.map(([n, w]): [string, string, string] => [n, "United States", w]),
+];
+
+const WORLD_DIR: DirectoryUniversity[] = EVERY_COUNTRY
   .filter(([, , w]) => !curatedDomains.has(regDomain(w)))
   .map(([n, c, w], i) => ({ id: `w-${i}`, name: n, country: c, website: w, curated: false }));
 
