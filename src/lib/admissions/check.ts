@@ -93,7 +93,8 @@ export function whatChanged(before: AdmissionWindow[], after: AdmissionWindow[],
   const now = new Set(after.map((w) => w.id));
   const lines = new Map<string, AdmissionChange>();
   const add = (w: AdmissionWindow, kind: AdmissionChange["kind"], from: string | null, to: string | null) => {
-    const key = [kind, w.intake, from, to].join("|");
+    // One source can cover hundreds of universities, so each gets its own line.
+    const key = [kind, w.university, w.intake, from, to].join("|");
     const line = lines.get(key);
     if (line) {
       line.programmes += 1;

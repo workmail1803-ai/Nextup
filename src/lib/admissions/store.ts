@@ -61,7 +61,7 @@ async function fromDatabase(): Promise<Admissions | null> {
   };
 }
 
-const cached = unstable_cache(fromDatabase, ["admissions-v1"], { tags: [ADMISSIONS_TAG], revalidate: 3600 });
+const cached = unstable_cache(fromDatabase, ["admissions-v2"], { tags: [ADMISSIONS_TAG], revalidate: 3600 });
 
 // The cache holds entries up to 2 MB, so a large set is also kept in memory for
 // a few minutes rather than read again for every visitor.
